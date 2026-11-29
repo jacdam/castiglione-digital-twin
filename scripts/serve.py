@@ -2,7 +2,7 @@
 
 Usage: python3 scripts/serve.py [port] [--lan]   -> http://127.0.0.1:8765/outputs/viewer.html
   --lan  also listen on the local network (open http://<this-mac-ip>:8765/outputs/viewer.html on the phone);
-         notes can then also be saved from devices on the same private network.
+         other devices can view the map; notes are edited only from this computer.
 
 API
   GET  /api/annotations      -> {"annotations": [...]}           (data/annotations/annotations.json)

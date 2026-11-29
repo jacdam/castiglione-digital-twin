@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # Assemble the static Netlify site in dist/ (same layout as the repo, so relative paths in viewer.html keep working).
-# The annotation API of serve.py becomes a read-only snapshot: saving notes is not possible on the deployed site.
+# The annotation tool is local-only (viewer.html enables it only on localhost); the public site ships empty notes.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 rm -rf dist && mkdir -p dist/outputs dist/data/processed dist/api
 rsync -a --exclude '.DS_Store' --exclude '*.obj' --exclude 'castiglione_buildings.glb' --exclude 'viewer_v1_buildings_only.html' outputs/ dist/outputs/
 cp data/processed/castiglione_buildings.geojson dist/data/processed/
-if [ -f data/annotations/annotations.json ]; then cp data/annotations/annotations.json dist/api/annotations.json
-else echo '{"annotations": [], "groups": []}' > dist/api/annotations.json; fi
+# notes are a local-only editing tool: the public site ships no annotations at all
+echo '{"annotations": [], "groups": []}' > dist/api/annotations.json
 echo '{"photos": [], "folder": ""}' > dist/api/photos.json
 du -sh dist
