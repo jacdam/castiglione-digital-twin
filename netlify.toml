@@ -1,0 +1,21 @@
+# Deploy from this machine (the data is not in git): netlify deploy --build --prod
+[build]
+  command = "bash scripts/build_site.sh"
+  publish = "dist"
+
+[[redirects]]
+  from = "/"
+  to = "/outputs/viewer.html"
+  status = 302
+
+[[redirects]]
+  from = "/api/annotations"
+  to = "/api/annotations.json"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/api/photos"
+  to = "/api/photos.json"
+  status = 200
+  force = true

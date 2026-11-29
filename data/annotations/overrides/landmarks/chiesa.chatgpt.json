@@ -1,0 +1,413 @@
+
+{
+  "asset_type": "church_facade",
+  "description": "Traditional Italian Catholic church facade with attached bell tower on the right side.",
+  "reconstruction": {
+    "reference_image": {
+      "width": 661,
+      "height": 584,
+      "coordinate_system": {
+        "type": "normalized_2d",
+        "range": [0, 1000],
+        "origin": "top_left",
+        "x_axis": "right",
+        "y_axis": "down"
+      }
+    },
+    "architecture": {
+      "style": "Italian ecclesiastical architecture, neoclassical and late Baroque influences",
+      "building_type": "single_nave_church",
+      "symmetry": "main_facade_approximately_symmetric",
+      "main_material": "plastered_masonry",
+      "surface_finish": "smooth_plaster",
+      "overall_color": {
+        "main": "#D9C7A7",
+        "secondary": "#E9E1D1",
+        "architectural_details": "#E8E3D9",
+        "shadows": "#A99B84"
+      }
+    },
+    "facade": {
+      "position": {
+        "x": 55,
+        "y": 75,
+        "width": 600,
+        "height": 730
+      },
+      "geometry": "large_vertical_rectangular_facade_with_triangular_upper_pediment",
+      "main_wall": {
+        "shape": "rectangular",
+        "color": "#D9C7A7",
+        "surface": "smooth_light_beige_plaster",
+        "visible_base": true,
+        "vertical_divisions": [
+          {
+            "type": "pilaster",
+            "position": "far_left",
+            "material": "light_stone_or_painted_stucco",
+            "color": "#E8E3D9",
+            "width": 24,
+            "height": 100
+          },
+          {
+            "type": "pilaster",
+            "position": "left_inner",
+            "material": "light_stone_or_painted_stucco",
+            "color": "#E8E3D9"
+          },
+          {
+            "type": "pilaster",
+            "position": "right_inner",
+            "material": "light_stone_or_painted_stucco",
+            "color": "#E8E3D9"
+          },
+          {
+            "type": "pilaster",
+            "position": "far_right",
+            "material": "light_stone_or_painted_stucco",
+            "color": "#E8E3D9"
+          }
+        ],
+        "horizontal_cornices": [
+          {
+            "position": "upper_facade_transition",
+            "shape": "projecting_horizontal_moulding",
+            "color": "#E8E3D9",
+            "thickness": "medium",
+            "profile": "multiple_parallel_moulded_bands"
+          },
+          {
+            "position": "lower_facade_upper_boundary",
+            "shape": "continuous_horizontal_stone_band",
+            "color": "#E8E3D9"
+          }
+        ]
+      },
+      "upper_gable": {
+        "position": {
+          "x": 205,
+          "y": 75,
+          "width": 290,
+          "height": 320
+        },
+        "shape": "triangular_classical_pediment",
+        "roof_profile": {
+          "type": "pitched_triangle",
+          "apex_position": {
+            "x": 350,
+            "y": 75
+          },
+          "left_slope": "descending_from_apex_to_left",
+          "right_slope": "descending_from_apex_to_right",
+          "cornice": {
+            "type": "projecting_moulded_stone",
+            "color": "#E8E3D9",
+            "thickness": "medium"
+          }
+        },
+        "tympanum": {
+          "shape": "triangular",
+          "color": "#D9C7A7",
+          "surface": "smooth_plaster",
+          "decoration": "minimal"
+        },
+        "side_volutes": {
+          "present": true,
+          "description": "Curved ornamental transitions connecting the triangular central pediment with the lower lateral roofline.",
+          "left": {
+            "shape": "large_concave_curved_scroll",
+            "color": "#E8E3D9"
+          },
+          "right": {
+            "shape": "large_concave_curved_scroll",
+            "color": "#E8E3D9"
+          }
+        },
+        "cross": {
+          "present": true,
+          "position": "top_center",
+          "material": "dark_metal",
+          "shape": "simple_christian_cross",
+          "orientation": "vertical"
+        }
+      },
+      "central_window": {
+        "position": {
+          "x": 335,
+          "y": 310,
+          "width": 60,
+          "height": 90
+        },
+        "shape": "vertical_rectangle",
+        "frame": {
+          "material": "stone",
+          "color": "#E8E3D9",
+          "decoration": "ornamental_carved_stone_surround"
+        },
+        "glass": {
+          "color": "#263B4A",
+          "appearance": "dark_blue_tinted_glass",
+          "panels": "rectangular_divided_glazing"
+        },
+        "shutters": "not_visible",
+        "positioning": "centered_in_upper_gable"
+      },
+      "main_entrance": {
+        "position": {
+          "x": 335,
+          "y": 655,
+          "width": 80,
+          "height": 130
+        },
+        "shape": "rectangular_vertical_doorway",
+        "door": {
+          "type": "double_leaf_wooden_door",
+          "color": "#263C39",
+          "material": "painted_wood",
+          "finish": "dark_green",
+          "panels": "multiple_rectangular_recessed_panels",
+          "appearance": "traditional_heavy_church_door"
+        },
+        "stone_frame": {
+          "present": true,
+          "color": "#D6C7AD",
+          "shape": "rectangular_ornamental_portal",
+          "features": [
+            "vertical_stone_jambs",
+            "projecting_horizontal_lintel",
+            "triangular_broken_or_curved_pediment",
+            "decorative_carved_details"
+          ]
+        },
+        "pediment": {
+          "shape": "small_triangular_architectural_crown",
+          "color": "#D8C9AE",
+          "center_decoration": "small_cross_or_religious_motif"
+        },
+        "threshold": {
+          "material": "stone",
+          "appearance": "slightly_raised"
+        }
+      },
+      "side_openings": [
+        {
+          "position": "left_of_main_entrance",
+          "shape": "small_vertical_rectangular_opening",
+          "frame_color": "#E8E3D9",
+          "glass": "dark",
+          "door_or_window": "uncertain"
+        },
+        {
+          "position": "right_of_main_entrance",
+          "shape": "small_vertical_rectangular_opening",
+          "frame_color": "#E8E3D9",
+          "glass": "dark",
+          "door_or_window": "uncertain"
+        }
+      ],
+      "facade_base": {
+        "material": "masonry",
+        "color": "#C9B99D",
+        "appearance": "slightly_darker_lower_plaster",
+        "horizontal_stone_plinth": true
+      }
+    },
+    "bell_tower": {
+      "position": {
+        "x": 515,
+        "y": 55,
+        "width": 300,
+        "height": 755
+      },
+      "attachment": "attached_to_right_side_of_main_church_facade",
+      "geometry": "vertical_square_bell_tower",
+      "main_color": "#D9C7A7",
+      "architectural_trim_color": "#E8E3D9",
+      "sections": [
+        {
+          "name": "lower_clock_section",
+          "position": "lower_part",
+          "shape": "rectangular_vertical_mass",
+          "features": [
+            "large_horizontal_projecting_cornice",
+            "rectangular_recessed_wall_panel",
+            "large_round_clock"
+          ],
+          "clock": {
+            "position": "front_facing_facade",
+            "shape": "circle",
+            "background": "#E8E3D9",
+            "diameter": 105,
+            "border": {
+              "color": "#B9AA91",
+              "style": "simple_circular_stone_frame"
+            },
+            "numerals": {
+              "color": "#333333",
+              "style": "traditional_clock_numerals",
+              "arrangement": "circular"
+            },
+            "hands": {
+              "color": "#292929",
+              "count": 2,
+              "style": "traditional_clock_hands"
+            }
+          }
+        },
+        {
+          "name": "bell_chamber",
+          "position": "upper_middle",
+          "shape": "square_open_belfry",
+          "features": [
+            "large_arched_openings",
+            "vertical_stone_pilasters",
+            "decorative_columns",
+            "projecting_horizontal_cornices"
+          ],
+          "openings": [
+            {
+              "side": "front",
+              "shape": "tall_arched_opening",
+              "color": "#293A43",
+              "content": "visible_bell_inside",
+              "frame": "light_stone_arch"
+            },
+            {
+              "side": "visible_left_face",
+              "shape": "tall_arched_opening",
+              "color": "#293A43",
+              "content": "bell_visible_in_shadow",
+              "frame": "light_stone_arch"
+            }
+          ],
+          "columns": {
+            "material": "painted_stone_or_stucco",
+            "color": "#E8E3D9",
+            "style": "simple_classical_pilasters",
+            "position": "around_bell_openings"
+          },
+          "bells": {
+            "present": true,
+            "material": "dark_bronze",
+            "appearance": "partially_visible_inside_arches"
+          }
+        },
+        {
+          "name": "upper_roof_and_cupola",
+          "position": "top",
+          "shape": "octagonal_or_polygonal_transition_with_low_pitched_roof",
+          "color": "#D9C7A7",
+          "features": [
+            "small_circular_opening_on_front_face",
+            "projecting_cornice",
+            "sloping_roof_edges",
+            "metal_cross_or_weather_vane_at_top"
+          ],
+          "top_cross": {
+            "present": true,
+            "material": "dark_metal",
+            "position": "highest_point"
+          }
+        }
+      ],
+      "overall_proportions": {
+        "height": "approximately_equal_to_main_facade_height",
+        "width": "narrower_than_main_facade",
+        "orientation": "vertical",
+        "top": "slightly_higher_than_main_gable"
+      }
+    },
+    "architectural_details": {
+      "pilasters": {
+        "style": "classical",
+        "color": "#E8E3D9",
+        "depth": "slightly_projecting",
+        "purpose": "vertical_facade_division"
+      },
+      "cornices": {
+        "style": "classical_moulded",
+        "color": "#E8E3D9",
+        "depth": "projecting",
+        "appearance": "multiple_layered_horizontal_bands"
+      },
+      "ornamentation": {
+        "density": "moderate",
+        "style": "classical_ecclesiastical",
+        "elements": [
+          "triangular_pediment",
+          "curved_volutes",
+          "ornamental_window_surround",
+          "decorative_main_portal",
+          "stone_mouldings"
+        ]
+      }
+    },
+    "materials": [
+      {
+        "element": "main_facade",
+        "material": "painted_plaster",
+        "color": "#D9C7A7",
+        "texture": "smooth"
+      },
+      {
+        "element": "architectural_frames",
+        "material": "painted_stone_or_stucco",
+        "color": "#E8E3D9",
+        "texture": "smooth_with_moulded_profiles"
+      },
+      {
+        "element": "main_door",
+        "material": "painted_wood",
+        "color": "#263C39",
+        "texture": "matte"
+      },
+      {
+        "element": "window_glass",
+        "material": "glass",
+        "color": "#263B4A",
+        "texture": "dark_reflective"
+      },
+      {
+        "element": "bells",
+        "material": "bronze",
+        "color": "#49463D"
+      },
+      {
+        "element": "crosses",
+        "material": "metal",
+        "color": "#55534B"
+      }
+    ],
+    "visual_rendering": {
+      "lighting": "natural_daylight",
+      "surface_condition": "slightly_weathered_but_well_preserved",
+      "shadows": "soft_architectural_shadows",
+      "wall_texture": "subtle_aged_plaster",
+      "render_style": "realistic_architectural_3d",
+      "avoid": [
+        "modern_architectural_elements",
+        "glass_curtain_walls",
+        "contemporary_doors",
+        "excessive_ornamentation",
+        "invented_windows",
+        "invented_balconies",
+        "surrounding_buildings",
+        "cars",
+        "people",
+        "street_furniture"
+      ]
+    },
+    "reconstruction_constraints": {
+      "preserve_original_proportions": true,
+      "preserve_relative_positions": true,
+      "preserve_bell_tower_on_right": true,
+      "preserve_main_gable_geometry": true,
+      "preserve_clock_position": true,
+      "preserve_door_and_window_positions": true,
+      "do_not_add_unobserved_openings": true,
+      "do_not_invent_hidden_facade_details": true,
+      "use_reference_image_as_primary_geometry_source": true,
+      "hidden_surfaces": "infer_only_minimal_geometry_required_for_3d_mesh"
+    }
+  }
+}

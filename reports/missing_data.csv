@@ -1,0 +1,506 @@
+building_id,source,source_id,tipologia,footprint_area_m2,height_m,height_method,height_confidence,qc_flags
+CTV_00003,DBGT2020_UN_VOL,VT334_0000000037,,236.07,3.5,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00004,DBGT2020_UN_VOL,VT334_0000000039,,74.6,3.3,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00008,DBGT2020_UN_VOL,VT334_0000000043,,24.37,3.3,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00012,DBGT2020_UN_VOL,VT334_0000013241,torre,12.44,14.11,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00014,DBGT2020_UN_VOL,VT334_0000013246,edificio generico,56.82,3.05,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00025,DBGT2020_UN_VOL,VT334_0000013266,edificio generico,69.22,5.35,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00041,DBGT2020_UN_VOL,VT334_0000013282,edificio generico,343.86,4.05,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00047,DBGT2020_UN_VOL,VT334_0000013288,edificio generico,162.3,4.52,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00107,DBGT2020_UN_VOL,VT334_0000013364,edificio generico,32.2,5.31,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00113,DBGT2020_UN_VOL,VT334_0000013370,edificio generico,125.51,4.62,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00118,DBGT2020_UN_VOL,VT334_0000013375,edificio generico,45.01,4.36,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00135,DBGT2020_UN_VOL,VT334_0000013392,edificio generico,33.71,10.46,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00162,DBGT2020_UN_VOL,VT334_0000013419,edificio generico,54.6,10.45,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00169,DBGT2020_UN_VOL,VT334_0000013426,edificio generico,23.59,8.49,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00171,DBGT2020_UN_VOL,VT334_0000013428,edificio generico,18.73,5.06,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00177,DBGT2020_UN_VOL,VT334_0000013434,edificio generico,42.38,7.15,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00193,DBGT2020_UN_VOL,VT334_0000013450,edificio generico,35.67,5.73,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00199,DBGT2020_UN_VOL,VT334_0000013456,edificio generico,88.4,5.79,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00200,DBGT2020_UN_VOL,VT334_0000013457,edificio generico,85.37,5.45,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00219,DBGT2020_UN_VOL,VT334_0000013476,edificio generico,69.28,6.32,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00226,DBGT2020_UN_VOL,VT334_0000013483,edificio generico,233.1,14.95,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00227,DBGT2020_UN_VOL,VT334_0000013484,edificio generico,71.94,14.61,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00229,DBGT2020_UN_VOL,VT334_0000013486,edificio generico,181.16,13.01,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00232,DBGT2020_UN_VOL,VT334_0000013489,edificio generico,182.41,11.19,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00235,DBGT2020_UN_VOL,VT334_0000013492,edificio generico,186.6,13.5,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00266,DBGT2020_UN_VOL,VT334_0000013523,edificio generico,132.96,9.66,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00274,DBGT2020_UN_VOL,VT334_0000013531,edificio generico,62.9,8.3,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00345,DBGT2020_UN_VOL,VT334_0000013602,edificio generico,98.03,3.07,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00366,DBGT2020_UN_VOL,VT334_0000013623,edificio generico,172.51,5.13,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00368,DBGT2020_UN_VOL,VT334_0000013625,edificio generico,105.58,6.66,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00375,DBGT2020_UN_VOL,VT334_0000013632,edificio generico,98.82,3.48,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00383,DBGT2020_UN_VOL,VT334_0000013640,edificio generico,134.93,9.68,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00395,DBGT2020_UN_VOL,VT334_0000013652,edificio generico,64.01,7.62,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00396,DBGT2020_UN_VOL,VT334_0000013653,edificio generico,63.71,8.49,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00398,DBGT2020_UN_VOL,VT334_0000013655,edificio generico,76.28,9.53,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00402,DBGT2020_UN_VOL,VT334_0000013659,edificio generico,63.47,9.25,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00403,DBGT2020_UN_VOL,VT334_0000013660,edificio generico,122.7,11.82,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00405,DBGT2020_UN_VOL,VT334_0000013662,edificio generico,105.76,12.83,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00406,DBGT2020_UN_VOL,VT334_0000013663,edificio generico,172.72,9.88,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00429,DBGT2020_UN_VOL,VT334_0000013686,edificio generico,137.75,9.82,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00435,DBGT2020_UN_VOL,VT334_0000013692,edificio generico,17.85,5.37,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00454,DBGT2020_UN_VOL,VT334_0000013711,edificio generico,56.0,9.95,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00486,DBGT2020_UN_VOL,VT334_0000013743,edificio generico,179.55,3.05,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00495,DBGT2020_UN_VOL,VT334_0000013752,edificio generico,60.5,3.16,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00497,DBGT2020_UN_VOL,VT334_0000013754,edificio generico,20.92,3.11,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00499,DBGT2020_UN_VOL,VT334_0000013756,edificio generico,74.65,3.93,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00504,DBGT2020_UN_VOL,VT334_0000013761,edificio generico,116.15,3.33,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00534,DBGT2020_UN_VOL,VT334_0000013791,edificio generico,22.6,5.77,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00573,DBGT2020_UN_VOL,VT334_0000013830,edificio generico,59.12,4.16,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00588,DBGT2020_UN_VOL,VT334_0000013845,edificio generico,158.72,13.94,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00591,DBGT2020_UN_VOL,VT334_0000013848,edificio generico,176.03,9.44,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00596,DBGT2020_UN_VOL,VT334_0000013853,edificio generico,15.53,7.54,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00598,DBGT2020_UN_VOL,VT334_0000013855,edificio generico,65.55,7.53,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00599,DBGT2020_UN_VOL,VT334_0000013856,edificio generico,91.41,12.17,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00607,DBGT2020_UN_VOL,VT334_0000013864,edificio generico,112.98,9.21,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00613,DBGT2020_UN_VOL,VT334_0000013870,edificio generico,114.12,11.41,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00615,DBGT2020_UN_VOL,VT334_0000013872,edificio generico,62.1,11.54,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00622,DBGT2020_UN_VOL,VT334_0000013879,edificio generico,23.64,9.79,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00623,DBGT2020_UN_VOL,VT334_0000013880,edificio generico,31.64,11.74,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00624,DBGT2020_UN_VOL,VT334_0000013881,edificio generico,87.82,10.71,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00641,DBGT2020_UN_VOL,VT334_0000013898,edificio generico,61.18,4.18,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00655,DBGT2020_UN_VOL,VT334_0000013912,edificio generico,37.74,3.43,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00659,DBGT2020_UN_VOL,VT334_0000013916,edificio generico,49.92,3.51,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00689,DBGT2020_UN_VOL,VT334_0000014008,edificio generico,18.95,3.96,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00733,DBGT2020_UN_VOL,VT334_0000014079,edificio generico,93.8,3.19,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00780,DBGT2020_UN_VOL,VT334_0000014142,edificio generico,34.3,3.25,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00782,DBGT2020_UN_VOL,VT334_0000014144,edificio generico,82.17,3.55,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00783,DBGT2020_UN_VOL,VT334_0000014145,edificio generico,17.41,3.78,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00784,DBGT2020_UN_VOL,VT334_0000014146,edificio generico,128.93,6.66,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00785,DBGT2020_UN_VOL,VT334_0000014147,edificio generico,170.74,7.92,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00786,DBGT2020_UN_VOL,VT334_0000014148,edificio generico,25.19,3.78,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00787,DBGT2020_UN_VOL,VT334_0000014149,edificio generico,14.39,4.14,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00788,DBGT2020_UN_VOL,VT334_0000014150,edificio generico,144.16,6.84,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00789,DBGT2020_UN_VOL,VT334_0000014151,edificio generico,12.26,4.32,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00790,DBGT2020_UN_VOL,VT334_0000014152,edificio generico,420.45,5.76,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00791,DBGT2020_UN_VOL,VT334_0000014153,edificio generico,327.32,11.88,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00792,DBGT2020_UN_VOL,VT334_0000014154,edificio generico,310.2,4.25,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00795,DBGT2020_UN_VOL,VT334_0000014157,edificio generico,68.22,7.2,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00796,DBGT2020_UN_VOL,VT334_0000014158,edificio generico,130.17,3.96,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00797,DBGT2020_UN_VOL,VT334_0000014159,edificio generico,95.47,6.3,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00798,DBGT2020_UN_VOL,VT334_0000014160,edificio generico,181.9,3.6,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00799,DBGT2020_UN_VOL,VT334_0000014161,edificio generico,284.94,6.19,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00800,DBGT2020_UN_VOL,VT334_0000014162,edificio generico,156.9,6.48,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00801,DBGT2020_UN_VOL,VT334_0000014163,edificio generico,67.56,3.6,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00802,DBGT2020_UN_VOL,VT334_0000014164,edificio generico,71.92,3.42,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00805,DBGT2020_UN_VOL,VT334_0000014167,edificio generico,221.96,3.96,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00806,DBGT2020_UN_VOL,VT334_0000014168,edificio generico,51.72,4.14,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00807,DBGT2020_UN_VOL,VT334_0000014169,edificio generico,91.18,7.02,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00808,DBGT2020_UN_VOL,VT334_0000014170,edificio generico,78.35,4.14,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00821,DBGT2020_UN_VOL,VT334_0000014183,edificio generico,68.77,3.9,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_00823,DBGT2020_UN_VOL,VT334_0000014185,edificio generico,62.51,3.6,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00827,DBGT2020_UN_VOL,VT334_0000014189,edificio generico,78.56,5.85,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00828,DBGT2020_UN_VOL,VT334_0000014190,edificio generico,179.46,3.96,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00829,DBGT2020_UN_VOL,VT334_0000014191,edificio generico,65.87,5.76,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00830,DBGT2020_UN_VOL,VT334_0000014192,edificio generico,164.85,3.78,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00834,DBGT2020_UN_VOL,VT334_0000014201,edificio generico,99.76,3.06,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00835,DBGT2020_UN_VOL,VT334_0000014202,edificio generico,171.01,3.3,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00858,DBGT2020_UN_VOL,VT334_0000014230,edificio generico,56.69,7.07,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00861,DBGT2020_UN_VOL,VT334_0000014233,edificio generico,124.67,3.27,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00863,DBGT2020_UN_VOL,VT334_0000014235,edificio generico,71.69,3.15,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00872,DBGT2020_UN_VOL,VT334_0000014244,edificio generico,117.52,7.49,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00875,DBGT2020_UN_VOL,VT334_0000014248,edificio generico,88.79,3.36,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00887,DBGT2020_UN_VOL,VT334_0000014262,edificio generico,49.76,4.2,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00893,DBGT2020_UN_VOL,VT334_0000014268,edificio generico,30.34,3.89,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00895,DBGT2020_UN_VOL,VT334_0000014270,edificio generico,15.67,3.23,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00896,DBGT2020_UN_VOL,VT334_0000014271,edificio generico,20.04,4.01,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_00898,DBGT2020_UN_VOL,VT334_0000014273,edificio generico,81.09,3.97,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00901,DBGT2020_UN_VOL,VT334_0000014276,edificio generico,16.46,6.19,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00918,DBGT2020_UN_VOL,VT334_0000014296,baracca/tettoia,92.36,6.34,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00927,DBGT2020_UN_VOL,VT334_0000014305,baracca/tettoia,860.86,6.48,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00933,DBGT2020_UN_VOL,VT334_0000014311,edificio generico,265.6,3.6,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00934,DBGT2020_UN_VOL,VT334_0000014312,edificio generico,83.99,5.76,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00935,DBGT2020_UN_VOL,VT334_0000014313,edificio generico,235.2,4.12,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00945,DBGT2020_UN_VOL,VT334_0000014335,edificio generico,23.35,4.14,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_00981,DBGT2020_UN_VOL,VT334_0000016261,edificio generico,97.87,3.53,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_00989,DBGT2020_UN_VOL,VT334_0000016269,edificio generico,38.61,3.02,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01005,DBGT2020_UN_VOL,VT334_0000016285,edificio generico,39.32,4.36,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01013,DBGT2020_UN_VOL,VT334_0000016293,edificio generico,58.12,3.1,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01035,DBGT2020_UN_VOL,VT334_0000016316,edificio generico,34.81,3.66,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01056,DBGT2020_UN_VOL,VT334_0000016337,edificio generico,104.02,8.42,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01065,DBGT2020_UN_VOL,VT334_0000016354,edificio generico,152.34,3.28,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01070,DBGT2020_UN_VOL,VT334_0000016363,edificio generico,94.13,3.42,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01090,DBGT2020_UN_VOL,VT334_0000016397,edificio generico,104.3,3.54,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01091,DBGT2020_UN_VOL,VT334_0000016398,edificio generico,109.47,4.19,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01098,DBGT2020_UN_VOL,VT334_0000017532,edificio generico,62.53,3.9,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01102,DBGT2020_UN_VOL,VT334_0000017536,edificio generico,56.52,4.5,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01114,DBGT2020_UN_VOL,VT334_0000017590,edificio generico,48.75,4.87,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01123,DBGT2020_UN_VOL,VT334_0000017654,edificio generico,26.4,3.46,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01125,DBGT2020_UN_VOL,VT334_0000017657,edificio generico,385.73,4.46,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01127,DBGT2020_UN_VOL,VT334_0000017661,edificio generico,37.34,8.43,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01128,DBGT2020_UN_VOL,VT334_0000017662,edificio generico,79.45,4.77,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01129,DBGT2020_UN_VOL,VT334_0000017704,baracca/tettoia,405.94,3.51,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01136,DBGT2020_UN_VOL,VT334_0000017712,baracca/tettoia,30.71,3.89,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01148,DBGT2020_UN_VOL,VT334_0000017772,baracca/tettoia,252.37,4.14,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01149,DBGT2020_UN_VOL,VT334_0000017781,edificio generico,120.49,3.45,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01156,DBGT2020_UN_VOL,VT334_0000159212,edificio generico,54.98,8.23,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01173,DBGT2020_UN_VOL,VT334_0000159229,rudere/monumento,105.83,14.04,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01177,DBGT2020_UN_VOL,VT334_0000159233,edificio generico,363.46,5.87,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01185,DBGT2020_UN_VOL,VT334_0000164387,edificio generico,86.52,5.85,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01186,DBGT2020_UN_VOL,VT334_0000164391,edificio generico,336.65,6.0,L4_estimated_typology,0.15,
+CTV_01187,DBGT2020_UN_VOL,VT334_0000164392,edificio generico,54.36,6.0,L4_estimated_typology,0.15,
+CTV_01188,DBGT2020_UN_VOL,VT334_0000164393,baracca/tettoia,578.23,2.5,L4_estimated_typology,0.15,
+CTV_01189,DBGT2020_UN_VOL,VT334_0000164394,edificio generico,140.83,6.0,L4_estimated_typology,0.15,
+CTV_01191,DBGT2020_UN_VOL,VT334_0000164396,edificio generico,23.74,6.0,L4_estimated_typology,0.15,
+CTV_01192,DBGT2020_UN_VOL,VT334_0000164397,edificio generico,21.64,6.0,L4_estimated_typology,0.15,
+CTV_01193,DBGT2020_UN_VOL,VT334_0000164398,edificio generico,294.24,6.0,L4_estimated_typology,0.15,
+CTV_01194,DBGT2020_UN_VOL,VT334_0000164399,edificio generico,187.88,6.0,L4_estimated_typology,0.15,
+CTV_01195,DBGT2020_UN_VOL,VT334_0000164400,edificio generico,236.02,6.0,L4_estimated_typology,0.15,
+CTV_01196,DBGT2020_UN_VOL,VT334_0000164401,edificio generico,42.09,6.0,L4_estimated_typology,0.15,
+CTV_01197,DBGT2020_UN_VOL,VT334_0000164413,altro,76.12,6.0,L4_estimated_typology,0.15,
+CTV_01198,DBGT2020_UN_VOL,VT334_0000164414,altro,242.47,6.0,L4_estimated_typology,0.15,
+CTV_01199,DBGT2020_UN_VOL,VT334_0000164415,altro,72.0,6.0,L4_estimated_typology,0.15,
+CTV_01200,DBGT2020_UN_VOL,VT334_0000164416,altro,95.26,6.0,L4_estimated_typology,0.15,
+CTV_01201,DBGT2020_UN_VOL,VT334_0000164417,altro,70.0,6.0,L4_estimated_typology,0.15,
+CTV_01202,DBGT2020_UN_VOL,VT334_0000164418,altro,101.59,6.0,L4_estimated_typology,0.15,
+CTV_01203,DBGT2020_UN_VOL,VT334_0000164419,altro,73.07,6.0,L4_estimated_typology,0.15,
+CTV_01204,DBGT2020_UN_VOL,VT334_0000164420,altro,119.71,6.0,L4_estimated_typology,0.15,
+CTV_01205,DBGT2020_UN_VOL,VT334_0000164421,altro,74.65,6.0,L4_estimated_typology,0.15,
+CTV_01206,DBGT2020_UN_VOL,VT334_0000164422,altro,87.91,6.0,L4_estimated_typology,0.15,
+CTV_01207,DBGT2020_UN_VOL,VT334_0000164423,altro,73.88,6.0,L4_estimated_typology,0.15,vegetation_in_footprint
+CTV_01208,DBGT2020_UN_VOL,VT334_0000164427,altro,514.27,6.0,L4_estimated_typology,0.15,
+CTV_01209,DBGT2020_UN_VOL,VT334_0000164428,altro,85.5,6.0,L4_estimated_typology,0.15,
+CTV_01210,DBGT2020_UN_VOL,VT334_0000164437,edificio generico,250.06,6.0,L4_estimated_typology,0.15,
+CTV_01212,DBGT2020_UN_VOL,VT334_0000164467,baracca/tettoia,297.9,2.5,L4_estimated_typology,0.15,
+CTV_01216,DBGT2020_UN_VOL,VT334_0000166794,edificio generico,346.05,5.41,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01217,DBGT2020_UN_VOL,VT334_0000166802,edificio generico,543.45,3.06,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01218,DBGT2020_UN_VOL,VT334_0000166803,edificio generico,118.48,3.05,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01219,DBGT2020_UN_VOL,VT334_0000166804,edificio generico,89.26,0.24,L1_measured_dbgt_photogrammetry,0.9,implausibly_low;lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01220,DBGT2020_UN_VOL,VT334_0000166805,edificio generico,213.49,1.95,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01221,DBGT2020_UN_VOL,VT334_0000166806,edificio generico,191.66,4.13,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01222,DBGT2020_UN_VOL,VT334_0000166823,edificio generico,194.17,8.04,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01223,DBGT2020_UN_VOL,VT334_0000166824,edificio generico,138.04,3.08,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01224,DBGT2020_UN_VOL,VT334_0000166830,edificio generico,245.83,3.15,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01240,DBGT2020_UN_VOL,VT334_0000173524,tettoia/baracca,78.8,3.65,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01242,DBGT2020_UN_VOL,VT334_0000173526,tettoia/baracca,83.27,3.37,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01244,DBGT2020_UN_VOL,VT334_0000173528,tettoia/baracca,70.63,3.96,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01248,DBGT2020_UN_VOL,VT334_0000173532,tettoia/baracca,15.38,3.06,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01259,DBGT2020_UN_VOL,VT334_0000173543,tettoia/baracca,77.31,3.84,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01260,DBGT2020_UN_VOL,VT334_0000173544,tettoia/baracca,13.82,4.89,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01268,DBGT2020_UN_VOL,VT334_0000173558,edificio minore generico,15.64,3.83,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01273,DBGT2020_UN_VOL,VT334_0000173563,edificio minore generico,38.17,3.23,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01283,DBGT2020_UN_VOL,VT334_0000173581,edificio minore generico,35.49,3.19,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01288,DBGT2020_UN_VOL,VT334_0000173586,edificio minore generico,48.16,3.27,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01289,DBGT2020_UN_VOL,VT334_0000173587,edificio minore generico,47.11,3.86,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01295,DBGT2020_UN_VOL,VT334_0000173594,edificio minore generico,9.8,3.95,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01301,DBGT2020_UN_VOL,VT334_0000173611,edificio minore generico,29.35,3.58,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01304,DBGT2020_UN_VOL,VT334_0000173614,edificio minore generico,18.78,3.43,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01308,DBGT2020_UN_VOL,VT334_0000173618,edificio minore generico,42.29,3.69,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01309,DBGT2020_UN_VOL,VT334_0000173619,edificio minore generico,32.06,3.73,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01311,DBGT2020_UN_VOL,VT334_0000173621,edificio minore generico,13.04,3.99,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01316,DBGT2020_UN_VOL,VT334_0000173626,edificio minore generico,8.61,4.82,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01322,DBGT2020_UN_VOL,VT334_0000173632,edificio minore generico,7.79,3.67,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01335,DBGT2020_UN_VOL,VT334_0000173645,edificio minore generico,34.03,3.81,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01336,DBGT2020_UN_VOL,VT334_0000173646,edificio minore generico,10.26,3.32,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01337,DBGT2020_UN_VOL,VT334_0000173647,edificio minore generico,56.37,3.85,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01338,DBGT2020_UN_VOL,VT334_0000173648,edificio minore generico,147.28,3.78,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01341,DBGT2020_UN_VOL,VT334_0000173651,edificio minore generico,74.58,3.58,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01342,DBGT2020_UN_VOL,VT334_0000173652,edificio minore generico,69.8,3.37,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01344,DBGT2020_UN_VOL,VT334_0000173654,edificio minore generico,22.01,3.47,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01349,DBGT2020_UN_VOL,VT334_0000173659,edificio minore generico,18.86,3.87,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01354,DBGT2020_UN_VOL,VT334_0000173664,edificio minore generico,49.54,3.18,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01358,DBGT2020_UN_VOL,VT334_0000173668,edificio minore generico,23.39,3.3,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01360,DBGT2020_UN_VOL,VT334_0000173670,edificio minore generico,13.51,3.23,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01362,DBGT2020_UN_VOL,VT334_0000173672,edificio minore generico,14.64,3.69,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01363,DBGT2020_UN_VOL,VT334_0000173673,edificio minore generico,15.05,3.33,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01365,DBGT2020_UN_VOL,VT334_0000173675,edificio minore generico,63.79,3.94,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01366,DBGT2020_UN_VOL,VT334_0000173676,edificio minore generico,50.3,3.27,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01370,DBGT2020_UN_VOL,VT334_0000173680,edificio minore generico,6.89,3.38,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01380,DBGT2020_UN_VOL,VT334_0000173690,edificio minore generico,16.22,3.12,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01382,DBGT2020_UN_VOL,VT334_0000173692,edificio minore generico,13.85,3.25,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01385,DBGT2020_UN_VOL,VT334_0000173695,edificio minore generico,41.95,3.33,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01388,DBGT2020_UN_VOL,VT334_0000173698,edificio minore generico,54.64,3.29,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01392,DBGT2020_UN_VOL,VT334_0000173702,edificio minore generico,16.47,3.48,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01394,DBGT2020_UN_VOL,VT334_0000173704,edificio minore generico,43.66,3.92,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01396,DBGT2020_UN_VOL,VT334_0000173706,edificio minore generico,24.21,3.76,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01402,DBGT2020_UN_VOL,VT334_0000173712,edificio minore generico,82.58,3.41,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01405,DBGT2020_UN_VOL,VT334_0000173715,edificio minore generico,40.91,3.94,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01407,DBGT2020_UN_VOL,VT334_0000173717,edificio minore generico,57.34,3.07,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01409,DBGT2020_UN_VOL,VT334_0000173719,edificio minore generico,195.68,3.65,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01412,DBGT2020_UN_VOL,VT334_0000173722,edificio minore generico,34.38,3.16,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01416,DBGT2020_UN_VOL,VT334_0000173726,edificio minore generico,44.52,3.99,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01424,DBGT2020_UN_VOL,VT334_0000173734,edificio minore generico,17.15,3.77,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01427,DBGT2020_UN_VOL,VT334_0000173737,edificio minore generico,76.98,3.38,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01428,DBGT2020_UN_VOL,VT334_0000173738,edificio minore generico,32.41,3.04,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01429,DBGT2020_UN_VOL,VT334_0000173739,edificio minore generico,52.85,3.28,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01432,DBGT2020_UN_VOL,VT334_0000173742,edificio minore generico,52.89,3.24,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01443,DBGT2020_UN_VOL,VT334_0000173753,edificio minore generico,52.42,3.78,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01444,DBGT2020_UN_VOL,VT334_0000173754,edificio minore generico,27.32,3.46,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01448,DBGT2020_UN_VOL,VT334_0000173758,edificio minore generico,14.02,3.86,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01449,DBGT2020_UN_VOL,VT334_0000173759,edificio minore generico,24.95,3.31,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01451,DBGT2020_UN_VOL,VT334_0000173761,edificio minore generico,18.94,3.61,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01456,DBGT2020_UN_VOL,VT334_0000173766,edificio minore generico,34.88,3.15,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01457,DBGT2020_UN_VOL,VT334_0000173767,edificio minore generico,9.93,3.69,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01459,DBGT2020_UN_VOL,VT334_0000173769,edificio minore generico,28.76,3.77,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01460,DBGT2020_UN_VOL,VT334_0000173770,edificio minore generico,17.62,3.94,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01461,DBGT2020_UN_VOL,VT334_0000173771,edificio minore generico,25.62,3.15,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01465,DBGT2020_UN_VOL,VT334_0000173775,edificio minore generico,22.73,3.95,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01466,DBGT2020_UN_VOL,VT334_0000173776,edificio minore generico,40.74,3.95,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01467,DBGT2020_UN_VOL,VT334_0000173777,edificio minore generico,33.94,3.25,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01472,DBGT2020_UN_VOL,VT334_0000173782,edificio minore generico,28.77,3.11,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01475,DBGT2020_UN_VOL,VT334_0000173785,edificio minore generico,46.38,3.93,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint
+CTV_01483,DBGT2020_UN_VOL,VT334_0000173793,edificio minore generico,65.83,3.38,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01488,DBGT2020_UN_VOL,VT334_0000173798,edificio minore generico,25.74,3.08,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01491,DBGT2020_UN_VOL,VT334_0000173801,edificio minore generico,79.33,3.83,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01492,DBGT2020_UN_VOL,VT334_0000173802,edificio minore generico,13.29,3.2,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01494,DBGT2020_UN_VOL,VT334_0000173804,edificio minore generico,22.04,3.98,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01496,DBGT2020_UN_VOL,VT334_0000173806,edificio minore generico,15.13,3.48,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01497,DBGT2020_UN_VOL,VT334_0000173807,edificio minore generico,34.14,3.68,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01499,DBGT2020_UN_VOL,VT334_0000173809,edificio minore generico,29.7,3.08,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01505,DBGT2020_UN_VOL,VT334_0000173815,edificio minore generico,22.42,3.43,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01506,DBGT2020_UN_VOL,VT334_0000173816,edificio minore generico,17.86,3.84,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01508,DBGT2020_UN_VOL,VT334_0000173818,edificio minore generico,28.71,3.45,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01509,DBGT2020_UN_VOL,VT334_0000173819,edificio minore generico,24.12,3.62,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01520,DBGT2020_UN_VOL,VT334_0000173830,edificio minore generico,14.15,3.75,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01522,DBGT2020_UN_VOL,VT334_0000173832,edificio minore generico,17.92,3.9,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01524,DBGT2020_UN_VOL,VT334_0000173834,edificio minore generico,38.21,3.32,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01526,DBGT2020_UN_VOL,VT334_0000173836,edificio minore generico,8.13,3.21,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01527,DBGT2020_UN_VOL,VT334_0000173837,edificio minore generico,115.19,3.89,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01529,DBGT2020_UN_VOL,VT334_0000173839,edificio minore generico,154.13,3.98,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01532,DBGT2020_UN_VOL,VT334_0000173842,edificio minore generico,6.82,3.85,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01543,DBGT2020_UN_VOL,VT334_0000173871,edificio minore generico,13.96,3.67,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01544,DBGT2020_UN_VOL,VT334_0000173906,edificio minore generico,97.84,3.4,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01548,DBGT2020_UN_VOL,VT334_0000173922,edificio minore generico,20.86,3.25,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01549,DBGT2020_UN_VOL,VT334_0000173924,edificio minore generico,22.58,3.94,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01565,DBGT2020_UN_VOL,VT334_0000173952,edificio minore generico,83.25,3.4,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01575,DBGT2020_UN_VOL,VT334_0000173980,edificio minore generico,61.87,3.97,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01576,DBGT2020_UN_VOL,VT334_0000173981,edificio minore generico,42.64,3.27,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01577,DBGT2020_UN_VOL,VT334_0000173982,edificio minore generico,51.94,3.31,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01579,DBGT2020_UN_VOL,VT334_0000173984,edificio minore generico,83.18,3.95,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01580,DBGT2020_UN_VOL,VT334_0000173985,edificio minore generico,28.65,3.95,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01581,DBGT2020_UN_VOL,VT334_0000173986,edificio minore generico,20.82,3.71,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m
+CTV_01587,DBGT2020_UN_VOL,VT334_0000173992,edificio minore generico,20.55,3.06,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01588,DBGT2020_UN_VOL,VT334_0000173993,edificio minore generico,53.71,4.32,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01593,DBGT2020_UN_VOL,VT334_0000173998,edificio minore generico,32.67,3.82,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01594,DBGT2020_UN_VOL,VT334_0000173999,edificio minore generico,26.09,3.62,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01595,DBGT2020_UN_VOL,VT334_0000174000,edificio minore generico,27.97,3.5,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01596,DBGT2020_UN_VOL,VT334_0000174001,edificio minore generico,20.7,3.52,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01597,DBGT2020_UN_VOL,VT334_0000174002,edificio minore generico,22.7,3.18,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01598,DBGT2020_UN_VOL,VT334_0000174003,edificio minore generico,33.14,3.19,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01600,DBGT2020_UN_VOL,VT334_0000174005,edificio minore generico,47.21,3.95,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01602,DBGT2020_UN_VOL,VT334_0000174007,edificio minore generico,20.49,3.62,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01603,DBGT2020_UN_VOL,VT334_0000174008,edificio minore generico,54.73,3.1,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01604,DBGT2020_UN_VOL,VT334_0000174009,edificio minore generico,66.79,3.88,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01606,DBGT2020_UN_VOL,VT334_0000174011,edificio minore generico,16.25,3.54,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01607,DBGT2020_UN_VOL,VT334_0000174012,edificio minore generico,88.53,3.36,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01611,DBGT2020_UN_VOL,VT334_0000174016,edificio minore generico,31.4,3.59,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01612,DBGT2020_UN_VOL,VT334_0000174017,edificio minore generico,18.2,3.49,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01614,DBGT2020_UN_VOL,VT334_0000174019,edificio minore generico,94.91,3.69,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01616,DBGT2020_UN_VOL,VT334_0000174021,edificio minore generico,20.76,3.25,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01620,DBGT2020_UN_VOL,VT334_0000174025,edificio minore generico,12.27,3.06,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;vegetation_in_footprint;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01621,DBGT2020_UN_VOL,VT334_0000174026,edificio minore generico,23.89,3.06,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01622,DBGT2020_UN_VOL,VT334_0000174027,edificio minore generico,27.21,3.55,L1_measured_dbgt_photogrammetry,0.9,vegetation_in_footprint
+CTV_01623,DBGT2020_UN_VOL,VT334_0000174028,edificio minore generico,29.62,3.55,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01624,DBGT2020_UN_VOL,VT334_0000174029,edificio minore generico,15.87,3.94,L1_measured_dbgt_photogrammetry,0.9,lidar_dbgt_disagree>3m;lidar_bare_ground:built_after_lidar_or_demolished
+CTV_01626,DBGT2020_UN_VOL,VT334_0000174031,edificio minore generico,41.41,3.76,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01627,DBGT2020_UN_VOL,VT334_0000174032,edificio minore generico,47.87,3.04,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01628,DBGT2020_UN_VOL,VT334_0000174033,edificio minore generico,42.57,3.6,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01629,DBGT2020_UN_VOL,VT334_0000174034,edificio minore generico,16.85,3.78,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01630,DBGT2020_UN_VOL,VT334_0000174035,edificio minore generico,38.3,3.38,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01631,DBGT2020_UN_VOL,VT334_0000174036,edificio minore generico,38.64,3.15,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01632,DBGT2020_UN_VOL,VT334_0000174037,edificio minore generico,42.47,3.52,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01633,DBGT2020_UN_VOL,VT334_0000174038,edificio minore generico,35.92,3.95,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01634,DBGT2020_UN_VOL,VT334_0000174039,edificio minore generico,27.14,3.9,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01635,DBGT2020_UN_VOL,VT334_0000174040,edificio minore generico,104.32,3.82,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01636,DBGT2020_UN_VOL,VT334_0000174041,edificio minore generico,17.23,3.72,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01637,DBGT2020_UN_VOL,VT334_0000174042,edificio minore generico,26.58,3.21,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01638,DBGT2020_UN_VOL,VT334_0000174043,edificio minore generico,24.84,3.6,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01639,DBGT2020_UN_VOL,VT334_0000174044,edificio minore generico,22.23,3.54,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01640,DBGT2020_UN_VOL,VT334_0000174045,edificio minore generico,45.54,3.28,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01641,DBGT2020_UN_VOL,VT334_0000174046,edificio minore generico,64.05,3.28,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01642,DBGT2020_UN_VOL,VT334_0000174047,edificio minore generico,46.5,3.24,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01643,DBGT2020_UN_VOL,VT334_0000174048,edificio minore generico,138.08,3.96,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01644,DBGT2020_UN_VOL,VT334_0000174050,edificio minore generico,40.17,3.06,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01645,DBGT2020_UN_VOL,VT334_0000174051,edificio minore generico,12.22,3.37,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01646,DBGT2020_UN_VOL,VT334_0000174052,edificio minore generico,41.02,3.06,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01647,DBGT2020_UN_VOL,VT334_0000174053,edificio minore generico,41.94,3.06,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01648,DBGT2020_UN_VOL,VT334_0000174054,edificio minore generico,23.14,3.26,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01649,DBGT2020_UN_VOL,VT334_0000174055,edificio minore generico,21.06,4.0,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01650,DBGT2020_UN_VOL,VT334_0000174056,edificio minore generico,180.16,6.77,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01651,DBGT2020_UN_VOL,VT334_0000174057,edificio minore generico,52.77,3.6,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01652,DBGT2020_UN_VOL,VT334_0000174058,edificio minore generico,34.14,3.22,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01653,DBGT2020_UN_VOL,VT334_0000174059,edificio minore generico,14.66,3.16,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01654,DBGT2020_UN_VOL,VT334_0000174060,edificio minore generico,33.68,3.74,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01655,DBGT2020_UN_VOL,VT334_0000174061,edificio minore generico,35.59,3.25,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01656,DBGT2020_UN_VOL,VT334_0000174062,edificio minore generico,34.51,3.6,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01657,DBGT2020_UN_VOL,VT334_0000174063,edificio minore generico,22.66,3.22,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01658,DBGT2020_UN_VOL,VT334_0000174064,edificio minore generico,18.82,3.09,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01659,DBGT2020_UN_VOL,VT334_0000174065,edificio minore generico,31.5,3.0,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01660,DBGT2020_UN_VOL,VT334_0000174066,edificio minore generico,36.89,3.57,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01661,DBGT2020_UN_VOL,VT334_0000174067,edificio minore generico,23.98,4.35,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01662,DBGT2020_UN_VOL,VT334_0000174068,edificio minore generico,76.05,3.3,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01663,DBGT2020_UN_VOL,VT334_0000174069,edificio minore generico,39.32,3.15,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01664,DBGT2020_UN_VOL,VT334_0000174070,edificio minore generico,67.22,3.58,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01665,DBGT2020_UN_VOL,VT334_0000174071,edificio minore generico,24.88,3.89,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01666,DBGT2020_UN_VOL,VT334_0000174072,edificio minore generico,54.4,3.78,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01667,DBGT2020_UN_VOL,VT334_0000174073,edificio minore generico,37.13,3.42,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01668,DBGT2020_UN_VOL,VT334_0000174074,edificio minore generico,177.35,3.7,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01669,DBGT2020_UN_VOL,VT334_0000174075,edificio minore generico,23.4,3.37,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01670,DBGT2020_UN_VOL,VT334_0000174076,edificio minore generico,38.06,3.4,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01671,DBGT2020_UN_VOL,VT334_0000174077,edificio minore generico,22.65,3.62,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01672,DBGT2020_UN_VOL,VT334_0000174078,edificio minore generico,20.15,3.69,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01673,DBGT2020_UN_VOL,VT334_0000174079,edificio minore generico,26.58,3.26,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01674,DBGT2020_UN_VOL,VT334_0000174081,edificio minore generico,75.58,3.8,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01675,DBGT2020_UN_VOL,VT334_0000174087,edificio minore generico,34.12,3.96,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01676,DBGT2020_UN_VOL,VT334_0000174088,edificio minore generico,178.15,3.0,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01677,DBGT2020_UN_VOL,VT334_0000174089,edificio minore generico,156.47,3.66,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01678,DBGT2020_UN_VOL,VT334_0000174090,edificio minore generico,61.13,4.2,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01679,DBGT2020_UN_VOL,VT334_0000174095,edificio minore generico,42.76,3.0,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01680,DBGT2020_UN_VOL,VT334_0000174098,edificio minore generico,19.34,3.04,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01681,DBGT2020_UN_VOL,VT334_0000174099,edificio minore generico,40.32,3.75,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01682,DBGT2020_UN_VOL,VT334_0000174100,edificio minore generico,35.7,3.15,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01683,DBGT2020_UN_VOL,VT334_0000174101,edificio minore generico,15.66,3.4,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01684,DBGT2020_UN_VOL,VT334_0000174102,edificio minore generico,94.83,3.15,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01685,DBGT2020_UN_VOL,VT334_0000174103,edificio minore generico,13.86,3.37,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01686,DBGT2020_UN_VOL,VT334_0000174104,edificio minore generico,50.39,3.98,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01687,DBGT2020_UN_VOL,VT334_0000174105,edificio minore generico,85.99,3.6,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01688,DBGT2020_UN_VOL,VT334_0000174106,edificio minore generico,115.19,3.55,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01689,DBGT2020_UN_VOL,VT334_0000174107,edificio minore generico,40.06,3.82,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01690,DBGT2020_UN_VOL,VT334_0000174108,edificio minore generico,27.94,3.49,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01691,DBGT2020_UN_VOL,VT334_0000174109,edificio minore generico,17.91,3.67,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01692,DBGT2020_UN_VOL,VT334_0000174110,edificio minore generico,48.82,4.3,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01693,DBGT2020_UN_VOL,VT334_0000174111,edificio minore generico,66.46,3.48,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01694,DBGT2020_UN_VOL,VT334_0000174112,edificio minore generico,49.81,3.19,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01695,DBGT2020_UN_VOL,VT334_0000174113,edificio minore generico,45.21,3.0,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01696,DBGT2020_UN_VOL,VT334_0000174114,edificio minore generico,32.86,3.78,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01697,DBGT2020_UN_VOL,VT334_0000174115,edificio minore generico,33.1,3.0,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01698,DBGT2020_UN_VOL,VT334_0000174116,silos,16.52,3.76,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01699,DBGT2020_UN_VOL,VT334_0000174119,edificio minore generico,126.67,3.27,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01700,DBGT2020_UN_VOL,VT334_0000174125,edificio minore generico,30.64,3.94,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01701,DBGT2020_UN_VOL,VT334_0000174130,edificio minore generico,40.37,3.96,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01702,DBGT2020_UN_VOL,VT334_0000175116,tettoia/baracca,13.05,3.75,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01703,DBGT2020_UN_VOL,VT334_0000175117,tettoia/baracca,9.83,3.75,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01704,DBGT2020_UN_VOL,VT334_0000175118,tettoia/baracca,8.64,3.21,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01705,DBGT2020_UN_VOL,VT334_0000175119,tettoia/baracca,17.31,3.15,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01706,DBGT2020_UN_VOL,VT334_0000175120,tettoia/baracca,8.41,3.3,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01707,DBGT2020_UN_VOL,VT334_0000175144,tettoia/baracca,24.69,3.76,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01708,DBGT2020_UN_VOL,VT334_0000175145,tettoia/baracca,64.82,3.67,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01709,DBGT2020_UN_VOL,VT334_0000175146,tettoia/baracca,49.04,4.25,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01710,DBGT2020_UN_VOL,VT334_0000175147,tettoia/baracca,28.92,3.52,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01711,DBGT2020_UN_VOL,VT334_0000175148,tettoia/baracca,54.1,3.54,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01712,DBGT2020_UN_VOL,VT334_0000175155,edificio minore generico,46.2,3.32,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01713,DBGT2020_UN_VOL,VT334_0000175156,edificio minore generico,12.35,3.17,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01714,DBGT2020_UN_VOL,VT334_0000175157,edificio minore generico,13.96,3.31,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01715,DBGT2020_UN_VOL,VT334_0000175158,edificio minore generico,18.19,3.47,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01716,DBGT2020_UN_VOL,VT334_0000175159,edificio minore generico,26.59,3.89,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01717,DBGT2020_UN_VOL,VT334_0000175160,edificio minore generico,65.16,3.87,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01718,DBGT2020_UN_VOL,VT334_0000175161,edificio minore generico,14.63,3.38,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01719,DBGT2020_UN_VOL,VT334_0000175162,edificio minore generico,13.07,3.96,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01720,DBGT2020_UN_VOL,VT334_0000175163,edificio minore generico,15.14,3.67,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01721,DBGT2020_UN_VOL,VT334_0000175164,edificio minore generico,20.58,3.5,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01722,DBGT2020_UN_VOL,VT334_0000175165,edificio minore generico,11.34,3.98,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01723,DBGT2020_UN_VOL,VT334_0000175166,edificio minore generico,21.96,3.04,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01724,DBGT2020_UN_VOL,VT334_0000175167,edificio minore generico,43.98,3.45,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01725,DBGT2020_UN_VOL,VT334_0000175168,edificio minore generico,19.77,3.78,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01726,DBGT2020_UN_VOL,VT334_0000175169,edificio minore generico,26.57,3.31,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01727,DBGT2020_UN_VOL,VT334_0000175170,edificio minore generico,31.65,3.08,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01728,DBGT2020_UN_VOL,VT334_0000175171,edificio minore generico,32.3,3.88,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01729,DBGT2020_UN_VOL,VT334_0000175172,edificio minore generico,37.08,3.58,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01730,DBGT2020_UN_VOL,VT334_0000175173,edificio minore generico,23.31,3.86,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01731,DBGT2020_UN_VOL,VT334_0000175174,edificio minore generico,41.04,3.81,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01732,DBGT2020_UN_VOL,VT334_0000175175,edificio minore generico,12.84,3.77,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01733,DBGT2020_UN_VOL,VT334_0000175176,edificio minore generico,18.41,3.92,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01734,DBGT2020_UN_VOL,VT334_0000175177,edificio minore generico,21.2,3.05,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01735,DBGT2020_UN_VOL,VT334_0000175178,edificio minore generico,21.89,3.82,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01736,DBGT2020_UN_VOL,VT334_0000175179,edificio minore generico,21.08,3.1,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01737,DBGT2020_UN_VOL,VT334_0000175180,edificio minore generico,31.65,3.9,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01738,DBGT2020_UN_VOL,VT334_0000175181,edificio minore generico,49.01,3.99,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01739,DBGT2020_UN_VOL,VT334_0000175182,edificio minore generico,39.91,3.26,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01740,DBGT2020_UN_VOL,VT334_0000175183,edificio minore generico,31.57,3.13,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01741,DBGT2020_UN_VOL,VT334_0000175184,edificio minore generico,10.0,3.54,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01742,DBGT2020_UN_VOL,VT334_0000175185,edificio minore generico,66.31,3.34,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01743,DBGT2020_UN_VOL,VT334_0000175186,edificio minore generico,41.66,3.21,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01744,DBGT2020_UN_VOL,VT334_0000175187,edificio minore generico,19.94,3.2,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01745,DBGT2020_UN_VOL,VT334_0000175188,edificio minore generico,18.57,3.13,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01746,DBGT2020_UN_VOL,VT334_0000175189,edificio minore generico,27.46,3.61,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01747,DBGT2020_UN_VOL,VT334_0000175190,edificio minore generico,10.86,3.59,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01748,DBGT2020_UN_VOL,VT334_0000175191,edificio minore generico,20.13,3.86,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01749,DBGT2020_UN_VOL,VT334_0000175192,edificio minore generico,44.98,3.63,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01750,DBGT2020_UN_VOL,VT334_0000175193,edificio minore generico,16.64,3.93,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01751,DBGT2020_UN_VOL,VT334_0000175194,edificio minore generico,18.25,3.71,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01752,DBGT2020_UN_VOL,VT334_0000175195,edificio minore generico,38.57,3.8,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01753,DBGT2020_UN_VOL,VT334_0000175196,edificio minore generico,40.34,3.06,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01754,DBGT2020_UN_VOL,VT334_0000175197,edificio minore generico,12.58,3.1,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01755,DBGT2020_UN_VOL,VT334_0000175198,edificio minore generico,20.34,3.88,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01756,DBGT2020_UN_VOL,VT334_0000175199,edificio minore generico,35.77,3.44,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01757,DBGT2020_UN_VOL,VT334_0000175200,edificio minore generico,17.17,3.57,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01758,DBGT2020_UN_VOL,VT334_0000175201,edificio minore generico,31.42,3.16,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01759,DBGT2020_UN_VOL,VT334_0000175202,edificio minore generico,25.93,3.19,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01760,DBGT2020_UN_VOL,VT334_0000175203,edificio minore generico,32.42,7.14,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01761,DBGT2020_UN_VOL,VT334_0000175204,edificio minore generico,24.94,3.4,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01762,DBGT2020_UN_VOL,VT334_0000175205,edificio minore generico,19.84,3.4,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01763,DBGT2020_UN_VOL,VT334_0000175206,edificio minore generico,39.02,3.6,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01764,DBGT2020_UN_VOL,VT334_0000175207,edificio minore generico,41.46,3.07,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01765,DBGT2020_UN_VOL,VT334_0000175208,edificio minore generico,37.68,3.99,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01766,DBGT2020_UN_VOL,VT334_0000175209,edificio minore generico,15.51,3.94,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01767,DBGT2020_UN_VOL,VT334_0000175210,edificio minore generico,72.28,3.89,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01768,DBGT2020_UN_VOL,VT334_0000175217,edificio minore generico,143.0,3.12,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01769,DBGT2020_UN_VOL,VT334_0000175218,edificio minore generico,132.83,3.84,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01770,DBGT2020_UN_VOL,VT334_0000175219,edificio minore generico,26.95,8.14,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01771,DBGT2020_UN_VOL,VT334_0000175220,edificio minore generico,22.76,4.28,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01772,DBGT2020_UN_VOL,VT334_0000175224,edificio minore generico,16.02,3.14,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01773,DBGT2020_UN_VOL,VT334_0000175225,edificio minore generico,37.53,3.05,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01774,DBGT2020_UN_VOL,VT334_0000175226,edificio minore generico,18.08,3.67,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01775,DBGT2020_UN_VOL,VT334_0000175227,edificio minore generico,11.19,3.13,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01776,DBGT2020_UN_VOL,VT334_0000175235,edificio minore generico,26.7,3.64,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01777,DBGT2020_UN_VOL,VT334_0000175693,edificio minore generico,11.98,3.82,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01778,DBGT2020_UN_VOL,VT334_0000175694,edificio minore generico,16.07,3.57,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01779,DBGT2020_UN_VOL,VT334_0000175695,edificio minore generico,40.49,3.49,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01780,DBGT2020_UN_VOL,VT334_0000175696,edificio minore generico,23.28,3.93,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01781,DBGT2020_UN_VOL,VT334_0000175697,edificio minore generico,43.39,3.94,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01782,DBGT2020_UN_VOL,VT334_0000175698,edificio minore generico,51.1,3.09,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01783,DBGT2020_UN_VOL,VT334_0000175699,edificio minore generico,21.96,3.1,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01784,DBGT2020_UN_VOL,VT334_0000175700,edificio minore generico,44.84,3.48,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01785,DBGT2020_UN_VOL,VT334_0000175701,edificio minore generico,17.18,3.45,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01786,DBGT2020_UN_VOL,VT334_0000175702,edificio minore generico,29.53,3.3,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01787,DBGT2020_UN_VOL,VT334_0000175703,edificio minore generico,32.32,3.9,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01788,DBGT2020_UN_VOL,VT334_0000175704,edificio minore generico,11.32,3.45,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01789,DBGT2020_UN_VOL,VT334_0000175705,edificio minore generico,21.4,3.12,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01790,DBGT2020_UN_VOL,VT334_0000175706,edificio minore generico,34.17,3.07,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01791,DBGT2020_UN_VOL,VT334_0000175707,edificio minore generico,7.97,3.05,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01792,DBGT2020_UN_VOL,VT334_0000175708,edificio minore generico,24.69,3.56,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01793,DBGT2020_UN_VOL,VT334_0000175709,edificio minore generico,10.97,3.96,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01794,DBGT2020_UN_VOL,VT334_0000175710,edificio minore generico,46.29,3.96,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01795,DBGT2020_UN_VOL,VT334_0000175712,edificio minore generico,38.37,3.7,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01796,DBGT2020_UN_VOL,VT334_0000175713,edificio minore generico,52.14,4.2,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01797,DBGT2020_UN_VOL,VT334_0000175714,edificio minore generico,36.37,9.9,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01798,DBGT2020_UN_VOL,VT334_0000175726,edificio minore generico,43.63,3.71,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01799,DBGT2020_UN_VOL,VT334_0000175727,edificio minore generico,50.59,3.48,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01800,DBGT2020_UN_VOL,VT334_0000175741,edificio minore generico,13.71,3.21,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01801,DBGT2020_UN_VOL,VT334_0000175752,edificio minore generico,74.57,3.24,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01802,DBGT2020_UN_VOL,VT334_0000242674,edificio minore generico,20.48,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01803,DBGT2020_UN_VOL,VT334_0000242675,edificio minore generico,50.07,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01804,DBGT2020_UN_VOL,VT334_0000242679,altro,42.89,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01805,DBGT2020_UN_VOL,VT334_0000242680,altro,31.97,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01806,DBGT2020_UN_VOL,VT334_0000242682,altro,40.19,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01807,DBGT2020_UN_VOL,VT334_0000242683,altro,53.66,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01808,DBGT2020_UN_VOL,VT334_0000242684,altro,64.7,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01809,DBGT2020_UN_VOL,VT334_0000242685,altro,40.86,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01810,DBGT2020_UN_VOL,VT334_0000242686,altro,31.46,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01811,DBGT2020_UN_VOL,VT334_0000242689,altro,43.92,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01812,DBGT2020_UN_VOL,VT334_0000242690,altro,46.09,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01813,DBGT2020_UN_VOL,VT334_0000242809,edificio minore generico,30.82,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01814,DBGT2020_UN_VOL,VT334_0000242820,edificio minore generico,26.55,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01815,DBGT2020_UN_VOL,VT334_0000242821,edificio minore generico,22.3,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01816,DBGT2020_UN_VOL,VT334_0000242822,edificio minore generico,17.04,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01817,DBGT2020_UN_VOL,VT334_0000242824,edificio minore generico,28.08,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01818,DBGT2020_UN_VOL,VT334_0000242826,edificio minore generico,22.3,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01819,DBGT2020_UN_VOL,VT334_0000245735,edificio minore generico,9.82,3.09,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01820,DBGT2020_UN_VOL,VT334_0000245855,edificio minore generico,8.93,2.08,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01821,DBGT2020_UN_VOL,VT334_0000245856,edificio minore generico,19.91,2.16,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01822,DBGT2020_UN_VOL,VT334_0000245857,edificio minore generico,25.38,2.69,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01823,DBGT2020_UN_VOL,VT334_0000245858,edificio minore generico,7.37,2.06,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01824,DBGT2020_UN_VOL,VT334_0000245863,edificio minore generico,17.19,2.1,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01825,DBGT2020_UN_VOL,VT334_0000245864,edificio minore generico,17.87,2.09,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01826,DBGT2020_UN_VOL,VT334_0000245867,edificio minore generico,35.59,2.17,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01827,DBGT2020_UN_VOL,VT334_0000245896,edificio minore generico,14.85,2.17,L1_measured_dbgt_photogrammetry,0.9,no_lidar
+CTV_01828,OSM,w689669189,osm:yes,11.34,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01829,OSM,w1216528236,osm:roof,47.68,2.5,L4_estimated_typology,0.15,no_lidar
+CTV_01830,OSM,w1216528238,osm:yes,86.88,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01831,OSM,w1216528242,osm:yes,86.84,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01832,OSM,w1218248574,osm:yes,25.11,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01833,OSM,w1218248575,osm:yes,19.25,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01834,OSM,w1382719537,osm:house,120.63,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01835,OSM,w1382719539,osm:house,214.05,6.0,L4_estimated_typology,0.15,no_lidar
+CTV_01836,OSM,w1431224239,osm:yes,55.97,6.0,L4_estimated_typology,0.15,no_lidar

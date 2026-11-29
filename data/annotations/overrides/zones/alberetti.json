@@ -1,0 +1,72 @@
+{
+ "name": "Alberetti",
+ "note": "ann_mx150uzl",
+ "description": "data/annotations/overrides/landmarks/alberetti.chatgpt.json (from images/alberetti.png)",
+ "zone": [
+  [
+   270745.48,
+   4725203.86
+  ],
+  [
+   270756.58,
+   4725205.06
+  ],
+  [
+   270769.31,
+   4725194.2
+  ],
+  [
+   270773.66,
+   4725171.3
+  ],
+  [
+   270746.49,
+   4725177.74
+  ]
+ ],
+ "monument": {
+  "en": [
+   270761.6,
+   4725181.9
+  ],
+  "source": "DBGT MN_MAU point VT334_0000165130 (q 232.4)",
+  "face_toward": [
+   270778.9,
+   4725181.4
+  ]
+ },
+ "enclosure_m": 5.0,
+ "wall_edge": 4,
+ "wall_edge_why": "west edge touches DBGT green area AR_VRD VT334_0000021739 (distance 0.0 m)",
+ "trees": 6,
+ "tree_ring_m": 7.0,
+ "benches": 4,
+ "bench_ring_m": 4.6,
+ "colors": {
+  "stone": "#E6E1D5",
+  "stone2": "#C9C2B4",
+  "pedestal": "#D8D2C5",
+  "statue": "#EAE7DF",
+  "iron": "#4F514C",
+  "border": "#BDB4A2",
+  "lamp": "#77776F",
+  "bench": "#41443F",
+  "canopy": "#365B35",
+  "canopy2": "#466B43",
+  "trunk": "#68533F",
+  "paving": [
+   "#918A78",
+   "#A69B85",
+   "#777467",
+   "#B1A58F"
+  ],
+  "wall": "#77705E",
+  "planter": "#A85F42",
+  "shrub": "#56713D"
+ },
+ "flat": {
+  "level": "auto",
+  "cliff_min_drop": 1.5,
+  "why": "user note: the Alberetti area is part of Piazza Maggiore and completely flat at piazza level; on the green side it drops vertically (retaining wall). Level = piazza ground along the east edge (DBGT/LiDAR terrain 227.7-228.7). 'auto' = median of the piazza ground just outside the non-cliff edges."
+ }
+}

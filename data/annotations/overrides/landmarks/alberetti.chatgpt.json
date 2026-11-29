@@ -1,0 +1,458 @@
+
+{
+  "asset_id": "area_monumentale_01",
+  "asset_type": "public_square_memorial_garden",
+  "description": "Historic Italian public square featuring a central white stone commemorative monument, ornamental wrought iron enclosure, cobblestone paving, historic cast iron street lamp, benches, mature trees and surrounding stone landscaping.",
+  "reference": {
+    "image_width": 1481,
+    "image_height": 834,
+    "coordinate_system": {
+      "type": "normalized_2d",
+      "range": [0, 1000],
+      "origin": "top_left",
+      "x_axis": "right",
+      "y_axis": "down"
+    }
+  },
+  "scene": {
+    "type": "outdoor_public_space",
+    "architectural_style": "traditional_italian_historic_square",
+    "atmosphere": "historic_village_memorial_garden",
+    "lighting": "natural_daylight",
+    "dominant_materials": [
+      "white_carved_stone",
+      "dark_wrought_iron",
+      "natural_cobblestone",
+      "aged_cast_iron",
+      "natural_vegetation"
+    ],
+    "dominant_colors": [
+      "#E8E4D9",
+      "#AAA18D",
+      "#55534C",
+      "#77766B",
+      "#42633E",
+      "#827A68"
+    ]
+  },
+  "monument": {
+    "asset_type": "commemorative_column_monument",
+    "position": {
+      "x": 495,
+      "y": 295,
+      "width": 85,
+      "height": 390
+    },
+    "orientation": "front_facing_camera",
+    "material": "white_carved_natural_stone",
+    "main_color": "#E6E1D5",
+    "secondary_color": "#C9C2B4",
+    "surface_texture": "aged_carved_marble_or_limestone",
+    "geometry": {
+      "overall_shape": "vertical_monument_on_large_stone_pedestal",
+      "vertical_symmetry": true,
+      "base": {
+        "shape": "multi_level_rectangular_and_polygonal_stone_pedestal",
+        "position": "bottom",
+        "color": "#D8D2C5",
+        "details": [
+          "wide_rectangular_lower_platform",
+          "projecting_stone_mouldings",
+          "stepped_upper_sections",
+          "decorative_carved_reliefs",
+          "sculptural_ornaments_on_front"
+        ]
+      },
+      "central_pillar": {
+        "shape": "tall_rectangular_vertical_column",
+        "proportions": "narrow_and_elongated",
+        "color": "#E8E4DA",
+        "surface": "smooth_light_stone",
+        "details": [
+          "engraved_inscription_on_front",
+          "decorative_upper_cornice",
+          "slightly_projecting_side_mouldings",
+          "ornamental_carved_stone_details"
+        ],
+        "inscription": {
+          "present": true,
+          "position": "front_center",
+          "material": "engraved_stone",
+          "text": "not_legible_from_reference",
+          "reconstruction": "represent_as_subtle_engraved_lines_without_inventing_text"
+        }
+      },
+      "upper_crown": {
+        "shape": "ornamental_projecting_stone_capital",
+        "geometry": "sculptural_curved_pedestal_with_decorative_relief",
+        "color": "#D8D1C3",
+        "details": [
+          "curved_ornamental_mouldings",
+          "decorative_garland_or_drapery",
+          "projecting_stone_elements"
+        ]
+      },
+      "statue": {
+        "position": "top_of_monument",
+        "type": "human_figure_sculpture",
+        "material": "white_stone",
+        "color": "#EAE7DF",
+        "style": "classical_commemorative_sculpture",
+        "description": "Standing human figure wearing long flowing garments, positioned on a small elevated stone base. The figure has an expressive upright pose, with one or both arms raised or extended and sculptural ornamental details around the upper body.",
+        "orientation": "front_and_slightly_left",
+        "details": [
+          "long_robe",
+          "sculpted_folds",
+          "raised_arms",
+          "small_decorative_elements_around_figure"
+        ]
+      }
+    },
+    "3d_requirements": {
+      "model_as_separate_components": true,
+      "use_real_geometry_for_carved_details": true,
+      "preserve_vertical_proportions": true,
+      "avoid_flat_billboard_representation": true
+    }
+  },
+  "enclosure": {
+    "asset_type": "ornamental_wrought_iron_fence",
+    "position": {
+      "x": 340,
+      "y": 555,
+      "width": 660,
+      "height": 300
+    },
+    "material": "wrought_iron",
+    "main_color": "#4F514C",
+    "finish": "aged_dark_gray_metal",
+    "geometry": {
+      "type": "rectangular_perimeter_enclosure",
+      "height": "approximately_waist_height",
+      "structure": "repeating_decorative_metal_panels",
+      "panels": {
+        "pattern": "ornamental_scrollwork_and_curved_metalwork",
+        "details": [
+          "repeated_circular_scroll_motifs",
+          "curved_symmetric_iron_patterns",
+          "vertical_metal_bars",
+          "horizontal_connecting_bars",
+          "decorative_top_rail"
+        ]
+      },
+      "posts": {
+        "material": "stone_and_metal",
+        "shape": "vertical_support_posts",
+        "spacing": "regular",
+        "details": "some_supports_have_decorative_stone_finials"
+      },
+      "front_gate": {
+        "present": true,
+        "position": "front_center_right",
+        "shape": "ornamental_double_or_single_access_gate",
+        "material": "wrought_iron",
+        "color": "#4F514C",
+        "distinctive_feature": "large_vertical_pointed_lancet_or_flame_shaped_ornamental_motif",
+        "details": [
+          "interlaced_curved_metal_elements",
+          "pointed_arched_outline",
+          "decorative_internal_geometry"
+        ]
+      },
+      "lower_section": {
+        "type": "low_stone_border",
+        "material": "light_natural_stone",
+        "color": "#BDB4A2"
+      }
+    },
+    "reconstruction": {
+      "preserve_continuous_perimeter": true,
+      "preserve_decorative_patterns": true,
+      "preserve_gate_geometry": true,
+      "create_individual_metal_bars_and_scrolls": true,
+      "avoid_simple_flat_fence_texture": true
+    }
+  },
+  "street_lamp": {
+    "asset_type": "historic_ornamental_cast_iron_lamp_post",
+    "position": {
+      "x": 180,
+      "y": 0,
+      "width": 65,
+      "height": 945
+    },
+    "material": "cast_iron",
+    "color": "#77776F",
+    "finish": "aged_gray_metal",
+    "geometry": {
+      "type": "tall_vertical_lamp_post",
+      "shaft": {
+        "shape": "cylindrical_tapered_column",
+        "surface": "decorative_cast_iron",
+        "details": [
+          "vertical_grooves",
+          "decorative_rings",
+          "ornamental_bands"
+        ]
+      },
+      "base": {
+        "shape": "large_rounded_flared_pedestal",
+        "details": [
+          "circular_stepped_foot",
+          "decorative_fluted_section",
+          "ornamental_bulbous_mouldings",
+          "relief_carvings"
+        ]
+      },
+      "middle_ornament": {
+        "shape": "large_decorative_spherical_and_fluted_section",
+        "details": "ornamental_floral_and_classical_cast_iron_reliefs"
+      },
+      "upper_section": {
+        "shape": "long_slender_vertical_shaft",
+        "details": "decorative_collar_and_moulded_transitions"
+      },
+      "light_fixture": {
+        "visibility": "partially_cut_off_by_top_of_image",
+        "reconstruction": "do_not_invent_unseen_fixture_geometry"
+      }
+    }
+  },
+  "benches": [
+    {
+      "asset_type": "historic_metal_park_bench",
+      "position": {
+        "x": 350,
+        "y": 715,
+        "width": 180,
+        "height": 65
+      },
+      "material": "painted_metal",
+      "color": "#41443F",
+      "geometry": {
+        "seat": "horizontal_parallel_metal_slats",
+        "backrest": "horizontal_parallel_metal_slats",
+        "legs": "curved_metal_supports",
+        "armrests": "metal",
+        "style": "traditional_public_park_bench"
+      }
+    }
+  ],
+  "paving": {
+    "asset_type": "historic_cobblestone_square",
+    "position": "foreground_and_surrounding_monument",
+    "material": "natural_stone",
+    "colors": [
+      "#918A78",
+      "#A69B85",
+      "#777467",
+      "#B1A58F"
+    ],
+    "texture": "irregular_small_stone_cobblestones",
+    "geometry": {
+      "pattern": "random_irregular_stone_paving",
+      "stone_size": "small_and_medium",
+      "surface": "slightly_uneven",
+      "joints": "visible_mortar_or_dark_gaps",
+      "border": "some_stone_edge_borders"
+    },
+    "areas": [
+      {
+        "name": "front_pedestrian_area",
+        "material": "cobblestone",
+        "position": "foreground"
+      },
+      {
+        "name": "monument_surrounding_area",
+        "material": "cobblestone_and_stone",
+        "position": "inside_and_around_enclosure"
+      },
+      {
+        "name": "left_side_path",
+        "material": "cobblestone",
+        "position": "left_of_monument"
+      }
+    ]
+  },
+  "landscaping": {
+    "trees": [
+      {
+        "id": "tree_left_large",
+        "position": {
+          "x": 55,
+          "y": 90,
+          "width": 205,
+          "height": 610
+        },
+        "type": "mature_broadleaf_tree",
+        "canopy": {
+          "shape": "large_dense_rounded_canopy",
+          "color": "#365B35",
+          "texture": "dense_leaf_clusters",
+          "opacity": "high"
+        },
+        "trunk": {
+          "visibility": "partially_visible",
+          "color": "#68533F"
+        }
+      },
+      {
+        "id": "tree_left_middle",
+        "position": {
+          "x": 265,
+          "y": 405,
+          "width": 100,
+          "height": 240
+        },
+        "type": "small_mature_broadleaf_tree",
+        "canopy_color": "#466A3D"
+      },
+      {
+        "id": "tree_center_left",
+        "position": {
+          "x": 320,
+          "y": 420,
+          "width": 85,
+          "height": 230
+        },
+        "type": "small_broadleaf_tree",
+        "canopy_color": "#527545"
+      },
+      {
+        "id": "tree_center",
+        "position": {
+          "x": 415,
+          "y": 410,
+          "width": 135,
+          "height": 250
+        },
+        "type": "mature_broadleaf_tree",
+        "canopy_color": "#466B43"
+      },
+      {
+        "id": "tree_right_large",
+        "position": {
+          "x": 640,
+          "y": 70,
+          "width": 350,
+          "height": 630
+        },
+        "type": "large_mature_broadleaf_tree",
+        "canopy": {
+          "shape": "wide_dense_rounded_canopy",
+          "color": "#365C32",
+          "texture": "dense_foliage",
+          "opacity": "high"
+        },
+        "trunk": {
+          "visibility": "partially_obstructed",
+          "color": "#68533F"
+        }
+      }
+    ],
+    "flowerbeds": {
+      "present": true,
+      "position": "left_side_near_stone_wall",
+      "containers": {
+        "type": "rectangular_planters",
+        "material": "terracotta_or_masonry",
+        "color": "#A85F42"
+      },
+      "vegetation": "small_shrubs_and_ornamental_plants"
+    },
+    "monument_garden": {
+      "position": "inside_iron_enclosure",
+      "elements": [
+        {
+          "type": "small_ornamental_shrubs",
+          "shape": "rounded_pruned_bushes",
+          "color": "#56713D"
+        },
+        {
+          "type": "small_groundcover",
+          "color": "#55713F"
+        }
+      ]
+    }
+  },
+  "surrounding_architecture": {
+    "left_stone_wall": {
+      "position": "far_left_background",
+      "visibility": "partially_hidden_by_trees",
+      "material": "natural_stone_masonry",
+      "color": "#77705E",
+      "texture": "rough_irregular_stone",
+      "geometry": "low_retaining_wall_with_taller_building_section_behind",
+      "planters": "terracotta_planters_on_wall"
+    },
+    "background": {
+      "type": "open_landscape",
+      "visibility": "behind_monument_and_trees",
+      "elements": [
+        "distant_green_hills",
+        "low_stone_boundary_wall",
+        "open_sky"
+      ],
+      "importance": "secondary"
+    }
+  },
+  "3d_reconstruction": {
+    "modeling_strategy": "reconstruct_as_a_complete_outdoor_urban_scene",
+    "coordinate_system": {
+      "type": "world_space",
+      "orientation": "derive_from_reference_and_existing_map",
+      "dimensions": "use_existing_3d_map_scale"
+    },
+    "modeling_priority": [
+      "central_white_stone_monument",
+      "ornamental_iron_perimeter_fence",
+      "historic_lamp_post",
+      "cobblestone_ground",
+      "large_mature_trees",
+      "historic_park_bench",
+      "left_stone_wall",
+      "small_ornamental_garden"
+    ],
+    "geometry_requirements": {
+      "monument": "full_3d_mesh_with_sculptural_relief",
+      "fence": "individual_3d_metal_elements",
+      "lamp_post": "full_height_decorative_mesh",
+      "trees": "realistic_3d_tree_assets",
+      "bench": "separate_3d_object",
+      "ground": "realistic_irregular_stone_surface"
+    },
+    "spatial_constraints": {
+      "monument_is_central": true,
+      "monument_is_inside_fenced_area": true,
+      "fence_surrounds_garden": true,
+      "lamp_post_is_left_of_monument": true,
+      "bench_is_in_front_of_monument": true,
+      "large_tree_is_on_right": true,
+      "large_tree_is_on_left": true,
+      "preserve_relative_object_positions": true
+    },
+    "rendering": {
+      "style": "photorealistic_architectural_visualization",
+      "lighting": "natural_sunlight",
+      "shadows": "realistic_soft_shadows",
+      "materials": "physically_based_rendering",
+      "vegetation": "realistic_leaf_and_bark_materials"
+    },
+    "exclude": [
+      "cars",
+      "pedestrians",
+      "temporary_objects",
+      "google_maps_interface",
+      "navigation_controls",
+      "watermarks",
+      "traffic"
+    ]
+  },
+  "uncertainties": [
+    "Exact dimensions of the monument are not available.",
+    "The inscription on the monument is not sufficiently legible.",
+    "The upper section of the street lamp is cut off by the image.",
+    "The complete perimeter geometry of the fence is partially obscured by perspective.",
+    "The exact species of the trees cannot be determined from the image."
+  ]
+}

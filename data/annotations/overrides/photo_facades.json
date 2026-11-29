@@ -1,0 +1,50 @@
+{
+ "_doc": "Photo facades projected on landmark buildings (scripts/18_architecture.py). facing_az = compass direction the photographed facade faces (0=N, 90=E, 180=S, 270=W). The photo is projected orthographically on the group's outer walls facing that way; sky becomes transparent so the real silhouette shows above the roofs. Photo height = facade width x image aspect ratio. toward = [E,N] of the square the facade looks onto: only walls with a clear line of sight to it are used.",
+ "facades": [
+  {
+   "name": "chiesa",
+   "note": "ann_mx13i0zr",
+   "photo": "images/chiesa.png",
+   "buildings": [
+    "CTV_01175",
+    "CTV_01174",
+    "CTV_01173",
+    "CTV_00011"
+   ],
+   "facing_az": 270,
+   "why": "facade looks west onto Piazza Maggiore (OSM pin 'Castiglione in Teverina')",
+   "toward": [
+    270778.9,
+    4725181.4
+   ]
+  },
+  {
+   "name": "comune",
+   "note": "ann_mx13jcph",
+   "photo": "images/comune.png",
+   "buildings": [
+    "CTV_01162"
+   ],
+   "facing_az": 7,
+   "why": "north wall faces Piazza Maggiore",
+   "toward": [
+    270778.9,
+    4725181.4
+   ]
+  },
+  {
+   "name": "castello",
+   "note": "ann_mx13jz6a",
+   "photo": "images/castello.png",
+   "buildings": [
+    "CTV_01166"
+   ],
+   "facing_az": 6,
+   "why": "north wall (28 m) faces Piazza Maggiore",
+   "toward": [
+    270778.9,
+    4725181.4
+   ]
+  }
+ ]
+}

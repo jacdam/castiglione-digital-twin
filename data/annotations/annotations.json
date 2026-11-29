@@ -1,0 +1,706 @@
+{
+ "updated": "2026-11-29T04:34:46",
+ "crs": "EPSG:25833",
+ "annotations": [
+  {
+   "id": "ann_mx13i0zr",
+   "created": "2026-11-29T00:22:53",
+   "status": "eseguita",
+   "title": "Chiesa - Facciata",
+   "text": "Istruzione da seguire: la facciata della chiesa, che affaccia direttamente sulla piazza, si trova nella cartella images/chiesa.jpg",
+   "category": "edificio",
+   "photos": [],
+   "updated": "2026-11-29T02:00:01",
+   "targets": {
+    "buildings": [
+     "CTV_01175",
+     "CTV_01174",
+     "CTV_01173",
+     "CTV_00011"
+    ],
+    "groups": [
+     "CHIESA"
+    ],
+    "zone": null,
+    "point": null
+   },
+   "camera": {
+    "target": [
+     270776.31,
+     4725242.85
+    ],
+    "distance": 79.2
+   },
+   "result": "Modello 3D della chiesa dal JSON ChatGPT: facciata intonaco #D9C7A7 su lato ovest (piazza), 4 lesene, trabeazione, ordine superiore con finestra centrale, timpano triangolare con volute e croce, portale con frontone; campanile su CTV_00011 con orologio, cella campanaria ad archi, campana, tamburo ottagonale con oculo, tetto e croce."
+  },
+  {
+   "id": "ann_mx13jcph",
+   "created": "2026-11-29T00:23:55",
+   "status": "eseguita",
+   "title": "Comune",
+   "text": "Istruzione da eseguire: la facciata si trova in images/comune.jpeg",
+   "category": "facciata",
+   "photos": [],
+   "updated": "2026-11-29T02:00:01",
+   "targets": {
+    "buildings": [
+     "CTV_01162"
+    ],
+    "groups": [],
+    "zone": null,
+    "point": null
+   },
+   "camera": {
+    "target": [
+     270794.18,
+     4725200.19
+    ],
+    "distance": 70.1
+   },
+   "result": "Modello 3D del comune dal JSON ChatGPT: 5 archi a piano terra (porta centrale), 2 file da 5 finestre in legno con cornici in mattoni, marcapiani in mattoni #9B684D, stemma, bandiere Italia/UE, tetto in coppi scuri."
+  },
+  {
+   "id": "ann_mx13jz6a",
+   "created": "2026-11-29T00:24:24",
+   "status": "eseguita",
+   "title": "Castello",
+   "text": "Istruzioni da eseguire: la facciata del castello si trova in images/castello",
+   "category": "facciata",
+   "photos": [],
+   "updated": "2026-11-29T02:00:01",
+   "targets": {
+    "buildings": [
+     "CTV_01166"
+    ],
+    "groups": [],
+    "zone": null,
+    "point": null
+   },
+   "camera": {
+    "target": [
+     270777.9,
+     4725187.8
+    ],
+    "distance": 70.7
+   },
+   "result": "Modello 3D del castello dal JSON ChatGPT: muratura in pietra irregolare #827B69, torre quadrata merlata a sinistra con base a scarpa, 2 finestre e porta ad arco; facciata con 2 file da 5 finestre, 3 ingressi; corpo più alto a destra, tetto in coppi scuri."
+  },
+  {
+   "id": "ann_mx150uzl",
+   "created": "2026-11-29T01:05:31",
+   "status": "eseguita",
+   "title": "Alberetti",
+   "text": "Questa zona si chiama \"alberetti\". è costituita da un monumento dei caduti al centro, una richiera un muretto sul lato che punta verso un area verde. L'immagine di riferimento è alberetti.jpeg",
+   "category": "zona",
+   "photos": [],
+   "updated": "2026-11-29T02:15:12",
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": [
+     [
+      270745.48,
+      4725203.86
+     ],
+     [
+      270756.58,
+      4725205.06
+     ],
+     [
+      270769.31,
+      4725194.2
+     ],
+     [
+      270773.66,
+      4725171.3
+     ],
+     [
+      270746.49,
+      4725177.74
+     ]
+    ],
+    "point": null
+   },
+   "camera": {
+    "target": [
+     270746.6,
+     4725189.59
+    ],
+    "distance": 46.9
+   },
+   "result": "Zona Alberetti in 3D (scripts/19_zones.py, config data/annotations/overrides/zones/alberetti.json): monumento ai caduti in pietra bianca sul punto DBGT MN_MAU (piedistallo a gradoni, pilastro con iscrizione, coronamento con festoni, statua con braccio alzato rivolta verso la piazza); recinzione quadrata 5x5 m in ferro battuto su cordolo in pietra con cancello a lancetta lato piazza; giardino interno; 6 alberi e 4 panchine in ferro intorno; lampione in ghisa; muretto in pietra con ringhiera e fioriere sul lato ovest (confine con area verde DBGT); pavimentazione a ciottoli. Alberi/arredi generici rimossi dalla zona; collisioni aggiunte."
+  },
+  {
+   "id": "ann_alberetti_corr",
+   "created": "2026-11-29T02:26:13",
+   "updated": "2026-11-29T02:26:13",
+   "status": "eseguita",
+   "title": "Alberetti-correggere",
+   "category": "correzione",
+   "text": "(trascritta dalla chat: la nota non risultava salvata) La zona Alberetti fa parte della piazza ed è completamente in piano; il lato verso l'area verde va giù a strapiombo come un muro. Fare la zona piana all'altezza della piazza, con il muretto in alto e lo strapiombo verso il verde.",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": [
+     [
+      270745.48,
+      4725203.86
+     ],
+     [
+      270756.58,
+      4725205.06
+     ],
+     [
+      270769.31,
+      4725194.2
+     ],
+     [
+      270773.66,
+      4725171.3
+     ],
+     [
+      270746.49,
+      4725177.74
+     ]
+    ],
+    "point": null
+   },
+   "camera": null,
+   "result": "Zona resa una piattaforma piana a 228.11 m s.l.m. (quota della piazza, calcolata dal terreno lungo i lati verso la piazza) con fianchi verticali in pietra fino al terreno sottostante (fino a ~10 m di salto verso l'area verde). Muretto + ringhiera in cima su tutti i tratti dove il terreno esterno scende più di 1.5 m (39.5 m). Monumento, alberi, panchine e ciottoli ora alla quota della piazza; nel viewer terreno e camminata piani nella zona."
+  },
+  {
+   "id": "ann_bars",
+   "created": "2026-11-29T03:50:38",
+   "updated": "2026-11-29T03:50:38",
+   "status": "eseguita",
+   "title": "Bar del Corso e Bar Lillo",
+   "category": "edificio",
+   "text": "(dalla chat) Mettere sulla mappa il Bar del Corso e il Bar Lillo.",
+   "photos": [],
+   "targets": {
+    "buildings": [
+     "CTV_00381",
+     "CTV_00308"
+    ],
+    "groups": [],
+    "zone": null,
+    "point": null
+   },
+   "camera": null,
+   "result": "Bar del Corso: Corso Roma 21 (Sky Trova Bar, Facebook) -> CTV_00381, facciata est su Corso Roma (posizione stimata: il civico 21 non ha coordinate ANNCSU). Bar Lillo: Via del Masseto 1 (Sisal, Sky) -> civico ANNCSU reale, CTV_00308. Vetrina, insegna con il nome, tenda a strisce, lanterne, 3 tavolini con sedie e ombrelloni, lavagna, vasi. scripts/20_shops.py, data/annotations/overrides/shops/shops.json."
+  },
+  {
+   "id": "ann_mx196zqa",
+   "created": "2026-11-29T03:02:16",
+   "status": "eseguita",
+   "title": "Bar del corso",
+   "text": "Bar del corso",
+   "category": "correzione",
+   "photos": [],
+   "updated": "2026-11-29T04:03:23",
+   "targets": {
+    "buildings": [
+     "CTV_00383"
+    ],
+    "groups": [],
+    "zone": null,
+    "point": null
+   },
+   "camera": {
+    "target": [
+     270819.03,
+     4725277.1
+    ],
+    "distance": 61.4
+   },
+   "result": "Bar del Corso spostato su CTV_00383: vetrina sul lato di 11.5 m verso la strada (Corso Roma / Via Orvietana, ~1.4 m dall'asse stradale), con insegna, tenda e 3 tavolini."
+  },
+  {
+   "id": "ann_mx197etk",
+   "created": "2026-11-29T03:02:35",
+   "status": "eseguita",
+   "title": "Bar Lillo",
+   "text": "Bar Lillo",
+   "category": "correzione",
+   "photos": [],
+   "updated": "2026-11-29T04:03:23",
+   "targets": {
+    "buildings": [
+     "CTV_00906"
+    ],
+    "groups": [],
+    "zone": null,
+    "point": null
+   },
+   "camera": {
+    "target": [
+     270635.5,
+     4726031.71
+    ],
+    "distance": 133
+   },
+   "result": "Bar Lillo spostato su CTV_00906: vetrina sul lato di 30.3 m verso Via del Masseto, con insegna, tenda e 3 tavolini."
+  },
+  {
+   "id": "ann_mx1a3389",
+   "created": "2026-11-29T03:27:13",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "Banca",
+   "text": "Banca",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00476",
+     "buildings": [
+      "CTV_00476"
+     ],
+     "points": [
+      [
+       270793.19,
+       4725243.17,
+       229.77
+      ],
+      [
+       270793.2,
+       4725243.08,
+       235.19
+      ],
+      [
+       270793.5,
+       4725232.14,
+       234.44
+      ],
+      [
+       270793.5,
+       4725232.07,
+       229.72
+      ]
+     ],
+     "normal": [
+      -1,
+      -0.027,
+      0
+     ],
+     "viewpoint": {
+      "e": 270787.3,
+      "n": 4725236.1,
+      "z": 230.5,
+      "yaw": -1.375,
+      "pitch": -0.013
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270788.27,
+     4725236.26
+    ],
+    "distance": 1.5
+   },
+   "result": "Negozio 'Banca' (banca) costruito sull'area disegnata in facciata dell'edificio CTV_00476: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  },
+  {
+   "id": "ann_mx1a42s8",
+   "created": "2026-11-29T03:27:59",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "BarInPiazza",
+   "text": "BarInPiazza",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00381",
+     "buildings": [
+      "CTV_00381"
+     ],
+     "points": [
+      [
+       270788,
+       4725218.23,
+       229.21
+      ],
+      [
+       270787.94,
+       4725217.86,
+       233.7
+      ],
+      [
+       270787.56,
+       4725224.64,
+       233.06
+      ],
+      [
+       270787.63,
+       4725224.76,
+       229.23
+      ]
+     ],
+     "normal": [
+      0.998,
+      0.057,
+      0
+     ],
+     "viewpoint": {
+      "e": 270791.8,
+      "n": 4725223.3,
+      "z": 230.5,
+      "yaw": -4.308,
+      "pitch": -0.108
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270790.9,
+     4725222.9
+    ],
+    "distance": 1.5
+   },
+   "result": "Negozio 'Bar in Piazza' (bar) costruito sull'area disegnata in facciata dell'edificio CTV_00381: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  },
+  {
+   "id": "ann_mx1a53ba",
+   "created": "2026-11-29T03:28:47",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "MacelleriaGobbi",
+   "text": "MacelleriaGobbi",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00477",
+     "buildings": [
+      "CTV_00477"
+     ],
+     "points": [
+      [
+       270792.53,
+       4725267.69,
+       233.69
+      ],
+      [
+       270792.45,
+       4725267.44,
+       230.63
+      ],
+      [
+       270792.57,
+       4725263.29,
+       230.37
+      ],
+      [
+       270792.63,
+       4725263.8,
+       233.67
+      ]
+     ],
+     "normal": [
+      -1,
+      -0.027,
+      0
+     ],
+     "viewpoint": {
+      "e": 270786.2,
+      "n": 4725268.7,
+      "z": 231.6,
+      "yaw": -7.623,
+      "pitch": -0.325
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270787.14,
+     4725268.93
+    ],
+    "distance": 1.5
+   },
+   "result": "Negozio 'Macelleria Gobbi' (macelleria) costruito sull'area disegnata in facciata dell'edificio CTV_00477: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  },
+  {
+   "id": "ann_mx1a5v0f",
+   "created": "2026-11-29T03:29:23",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "Cartoleria",
+   "text": "Cartoleria",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00384",
+     "buildings": [
+      "CTV_00384"
+     ],
+     "points": [
+      [
+       270784.31,
+       4725278.94,
+       231.42
+      ],
+      [
+       270784.23,
+       4725278.79,
+       234.46
+      ],
+      [
+       270784.02,
+       4725282.04,
+       233.51
+      ],
+      [
+       270784.09,
+       4725282.18,
+       231.85
+      ]
+     ],
+     "normal": [
+      0.998,
+      0.065,
+      0
+     ],
+     "viewpoint": {
+      "e": 270786.6,
+      "n": 4725282.1,
+      "z": 231.8,
+      "yaw": -3.797,
+      "pitch": -0.09
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270786.04,
+     4725281.35
+    ],
+    "distance": 1.5
+   },
+   "result": "Negozio 'Cartoleria' (cartoleria) costruito sull'area disegnata in facciata dell'edificio CTV_00384: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  },
+  {
+   "id": "ann_mx1a6vvi",
+   "created": "2026-11-29T03:30:10",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "NegozioParrucchieraSignoraEBarbiere",
+   "text": "NegozioParrucchieraSignoraEBarbiere",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00404",
+     "buildings": [
+      "CTV_00404"
+     ],
+     "points": [
+      [
+       270777.07,
+       4725320.06,
+       234.22
+      ],
+      [
+       270777.04,
+       4725320.14,
+       237.74
+      ],
+      [
+       270781.48,
+       4725320.47,
+       237.97
+      ],
+      [
+       270781.4,
+       4725320.38,
+       234.14
+      ]
+     ],
+     "normal": [
+      0.074,
+      -0.997,
+      0
+     ],
+     "viewpoint": {
+      "e": 270777.7,
+      "n": 4725313.8,
+      "z": 233.8,
+      "yaw": -6.354,
+      "pitch": 0.123
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270777.8,
+     4725314.78
+    ],
+    "distance": 1.4
+   },
+   "result": "Negozio 'Parrucchiera · Barbiere' (parrucchiere) costruito sull'area disegnata in facciata dell'edificio CTV_00404: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  },
+  {
+   "id": "ann_mx1a7g80",
+   "created": "2026-11-29T03:30:37",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "Farmacia",
+   "text": "Farmacia",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00397",
+     "buildings": [
+      "CTV_00397"
+     ],
+     "points": [
+      [
+       270779.37,
+       4725359.32,
+       235.52
+      ],
+      [
+       270779.29,
+       4725359.25,
+       239.24
+      ],
+      [
+       270778.78,
+       4725367.08,
+       239.35
+      ],
+      [
+       270778.82,
+       4725367.64,
+       235.44
+      ]
+     ],
+     "normal": [
+      0.998,
+      0.065,
+      0
+     ],
+     "viewpoint": {
+      "e": 270785.7,
+      "n": 4725359.5,
+      "z": 235.1,
+      "yaw": -4.688,
+      "pitch": -0.055
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270784.67,
+     4725359.49
+    ],
+    "distance": 1.4
+   },
+   "result": "Negozio 'Farmacia' (farmacia) costruito sull'area disegnata in facciata dell'edificio CTV_00397: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  },
+  {
+   "id": "ann_mx1a8y0a",
+   "created": "2026-11-29T03:31:46",
+   "updated": "2026-11-29T04:34:46",
+   "status": "eseguita",
+   "title": "VineriaPuntolungo",
+   "text": "VineriaPuntoLungo",
+   "category": "facciata",
+   "photos": [],
+   "targets": {
+    "buildings": [],
+    "groups": [],
+    "zone": null,
+    "point": null,
+    "facade": {
+     "building": "CTV_00937",
+     "buildings": [
+      "CTV_00937"
+     ],
+     "points": [
+      [
+       270785.45,
+       4725366.95,
+       238.27
+      ],
+      [
+       270785.58,
+       4725366.96,
+       235.58
+      ],
+      [
+       270810.6,
+       4725374.7,
+       235.27
+      ],
+      [
+       270810.81,
+       4725374.83,
+       238.44
+      ]
+     ],
+     "normal": [
+      -0.28,
+      0.906,
+      -0.316
+     ],
+     "viewpoint": {
+      "e": 270783.4,
+      "n": 4725370.7,
+      "z": 235.8,
+      "yaw": -8.644,
+      "pitch": 0.038
+     }
+    }
+   },
+   "camera": {
+    "target": [
+     270784.08,
+     4725369.96
+    ],
+    "distance": 1.4
+   },
+   "result": "Negozio 'Vineria Punto Lungo' (vineria) costruito sull'area disegnata in facciata dell'edificio CTV_00937: vetrina, insegna col nome e dettagli del tipo. scripts/20_shops.py."
+  }
+ ],
+ "groups": [
+  {
+   "id": "grp_mx13gwmd",
+   "name": "CHIESA",
+   "buildings": [
+    "CTV_01175",
+    "CTV_01174",
+    "CTV_01173",
+    "CTV_00011"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,283 @@
+{
+ "_doc": "Shops placed on the map (scripts/20_shops.py). Address from public listings (Sky Trova Bar, Sisal store locator, Facebook pages, found via Brave Search); position = ANNCSU house number when it has real coordinates, otherwise the building on the street that best fits the address. Google Maps is not used (terms of service).",
+ "shops": [
+  {
+   "name": "Bar del Corso",
+   "type": "bar",
+   "address": "Corso Roma 21",
+   "en": null,
+   "building": "CTV_00383",
+   "street": "Corso Roma",
+   "why": "building chosen by the user on the map (note ann_mx196zqa)",
+   "sources": [
+    "https://trovabar.sky.it (BAR DEL CORSO, Corso Roma 21)",
+    "https://facebook.com/bardelcorso2021"
+   ]
+  },
+  {
+   "name": "Bar Lillo",
+   "type": "bar",
+   "address": "Via del Masseto 1",
+   "en": null,
+   "building": "CTV_00906",
+   "street": "Via del Masseto",
+   "why": "building chosen by the user on the map (note ann_mx197etk)",
+   "sources": [
+    "https://negozi.sisal.com (Bar Lillo, Via del Masseto 1)",
+    "https://trovabar.sky.it (BAR LILLO, Via del Masseto 1/A)"
+   ]
+  },
+  {
+   "name": "Banca",
+   "type": "banca",
+   "note": "ann_mx1a3389",
+   "building": "CTV_00476",
+   "facade": {
+    "points": [
+     [
+      270793.19,
+      4725243.17,
+      229.77
+     ],
+     [
+      270793.2,
+      4725243.08,
+      235.19
+     ],
+     [
+      270793.5,
+      4725232.14,
+      234.44
+     ],
+     [
+      270793.5,
+      4725232.07,
+      229.72
+     ]
+    ],
+    "normal": [
+     -1,
+     -0.027,
+     0
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  },
+  {
+   "name": "Bar in Piazza",
+   "type": "bar",
+   "note": "ann_mx1a42s8",
+   "building": "CTV_00381",
+   "facade": {
+    "points": [
+     [
+      270788,
+      4725218.23,
+      229.21
+     ],
+     [
+      270787.94,
+      4725217.86,
+      233.7
+     ],
+     [
+      270787.56,
+      4725224.64,
+      233.06
+     ],
+     [
+      270787.63,
+      4725224.76,
+      229.23
+     ]
+    ],
+    "normal": [
+     0.998,
+     0.057,
+     0
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  },
+  {
+   "name": "Macelleria Gobbi",
+   "type": "macelleria",
+   "note": "ann_mx1a53ba",
+   "building": "CTV_00477",
+   "facade": {
+    "points": [
+     [
+      270792.53,
+      4725267.69,
+      233.69
+     ],
+     [
+      270792.45,
+      4725267.44,
+      230.63
+     ],
+     [
+      270792.57,
+      4725263.29,
+      230.37
+     ],
+     [
+      270792.63,
+      4725263.8,
+      233.67
+     ]
+    ],
+    "normal": [
+     -1,
+     -0.027,
+     0
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  },
+  {
+   "name": "Cartoleria",
+   "type": "cartoleria",
+   "note": "ann_mx1a5v0f",
+   "building": "CTV_00384",
+   "facade": {
+    "points": [
+     [
+      270784.31,
+      4725278.94,
+      231.42
+     ],
+     [
+      270784.23,
+      4725278.79,
+      234.46
+     ],
+     [
+      270784.02,
+      4725282.04,
+      233.51
+     ],
+     [
+      270784.09,
+      4725282.18,
+      231.85
+     ]
+    ],
+    "normal": [
+     0.998,
+     0.065,
+     0
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  },
+  {
+   "name": "Parrucchiera · Barbiere",
+   "type": "parrucchiere",
+   "note": "ann_mx1a6vvi",
+   "building": "CTV_00404",
+   "facade": {
+    "points": [
+     [
+      270777.07,
+      4725320.06,
+      234.22
+     ],
+     [
+      270777.04,
+      4725320.14,
+      237.74
+     ],
+     [
+      270781.48,
+      4725320.47,
+      237.97
+     ],
+     [
+      270781.4,
+      4725320.38,
+      234.14
+     ]
+    ],
+    "normal": [
+     0.074,
+     -0.997,
+     0
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  },
+  {
+   "name": "Farmacia",
+   "type": "farmacia",
+   "note": "ann_mx1a7g80",
+   "building": "CTV_00397",
+   "facade": {
+    "points": [
+     [
+      270779.37,
+      4725359.32,
+      235.52
+     ],
+     [
+      270779.29,
+      4725359.25,
+      239.24
+     ],
+     [
+      270778.78,
+      4725367.08,
+      239.35
+     ],
+     [
+      270778.82,
+      4725367.64,
+      235.44
+     ]
+    ],
+    "normal": [
+     0.998,
+     0.065,
+     0
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  },
+  {
+   "name": "Vineria Punto Lungo",
+   "type": "vineria",
+   "note": "ann_mx1a8y0a",
+   "building": "CTV_00937",
+   "facade": {
+    "points": [
+     [
+      270785.45,
+      4725366.95,
+      238.27
+     ],
+     [
+      270785.58,
+      4725366.96,
+      235.58
+     ],
+     [
+      270810.6,
+      4725374.7,
+      235.27
+     ],
+     [
+      270810.81,
+      4725374.83,
+      238.44
+     ]
+    ],
+    "normal": [
+     -0.28,
+     0.906,
+     -0.316
+    ]
+   },
+   "why": "shop front area drawn by the user on the facade in first-person mode"
+  }
+ ]
+}
