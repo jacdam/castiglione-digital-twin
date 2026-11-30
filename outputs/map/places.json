@@ -1,0 +1,332 @@
+[
+ {
+  "name": "Centro storico",
+  "category": "luogo",
+  "x": 5311.387941989058,
+  "y": 131.28216761787564,
+  "z": -1762.3851821990684,
+  "e": 270704.6,
+  "n": 4725499.9,
+  "source": "derived (densest building cluster)"
+ },
+ {
+  "name": "Comune di Castiglione in Teverina",
+  "category": "edificio pubblico",
+  "x": 5403.989625124377,
+  "y": 117.44900891486125,
+  "z": -1422.534059743397,
+  "e": 270797.2,
+  "n": 4725160.1,
+  "source": "OSM"
+ },
+ {
+  "name": "Municipio (sede amministrativa)",
+  "category": "edificio pubblico",
+  "x": 5405.015999999829,
+  "y": 117.11639775831458,
+  "z": -1420.4251000005752,
+  "e": 270798.3,
+  "n": 4725158.0,
+  "source": "DBGT SED_AMM"
+ },
+ {
+  "name": "Chiesa dei Santi Filippo e Giacomo",
+  "category": "chiesa",
+  "x": 5421.682592252619,
+  "y": 115.86599163109659,
+  "z": -1451.971823969856,
+  "e": 270814.9,
+  "n": 4725189.5,
+  "source": "OSM"
+ },
+ {
+  "name": "MUVIS - Museo del Vino",
+  "category": "museo",
+  "x": 5427.468909397372,
+  "y": 122.37508059117678,
+  "z": -1588.5466155782342,
+  "e": 270820.7,
+  "n": 4725326.1,
+  "source": "OSM"
+ },
+ {
+  "name": "Castiglione in Teverina",
+  "category": "punto di interesse",
+  "x": 5385.682633015735,
+  "y": 117.94571476466533,
+  "z": -1443.8353515248746,
+  "e": 270778.9,
+  "n": 4725181.4,
+  "source": "OSM"
+ },
+ {
+  "name": "Fontanile di Santa Lucia",
+  "category": "punto di interesse",
+  "x": 5163.707036635897,
+  "y": 117.19579440348133,
+  "z": -2066.322095048614,
+  "e": 270556.9,
+  "n": 4725803.9,
+  "source": "OSM"
+ },
+ {
+  "name": "Panchina gigante Via dei Tusci",
+  "category": "punto di interesse",
+  "x": 5544.700446553936,
+  "y": 72.65574547970155,
+  "z": -1426.202115783468,
+  "e": 270937.9,
+  "n": 4725163.7,
+  "source": "OSM"
+ },
+ {
+  "name": "Sermugnano",
+  "category": "punto di interesse",
+  "x": 2072.594770465512,
+  "y": 239.2251974238332,
+  "z": -2910.8541033267975,
+  "e": 267465.8,
+  "n": 4726648.4,
+  "source": "OSM"
+ },
+ {
+  "name": "Vaiano",
+  "category": "punto di interesse",
+  "x": 2852.78524323937,
+  "y": 210.93897245876167,
+  "z": -295.8544209720567,
+  "e": 268246.0,
+  "n": 4724033.4,
+  "source": "OSM"
+ },
+ {
+  "name": "CARABINIERI, CASTIGLIONE TEVERINA",
+  "category": "edificio",
+  "x": 5410.008202267112,
+  "y": 139.2029890607966,
+  "z": -2374.0001000007614,
+  "e": 270803.2,
+  "n": 4726111.5,
+  "source": "DBGT EDIFC_NOME"
+ },
+ {
+  "name": "IP",
+  "category": "edificio",
+  "x": 5216.413342894346,
+  "y": 144.39608139839333,
+  "z": -2306.147141898051,
+  "e": 270609.6,
+  "n": 4726043.7,
+  "source": "DBGT EDIFC_NOME"
+ },
+ {
+  "name": "MUVIS - Museo del Vino",
+  "category": "edificio",
+  "x": 5452.773291283345,
+  "y": 120.28027008835267,
+  "z": -1576.4326000008732,
+  "e": 270846.0,
+  "n": 4725314.0,
+  "source": "DBGT EDIFC_NOME"
+ },
+ {
+  "name": "Municipio",
+  "category": "edificio",
+  "x": 5407.698080668226,
+  "y": 116.27735056538796,
+  "z": -1415.4871000004932,
+  "e": 270800.9,
+  "n": 4725153.0,
+  "source": "DBGT EDIFC_NOME"
+ },
+ {
+  "name": "Campo sportivo 1",
+  "category": "sport",
+  "x": 5444.944932201528,
+  "y": 137.1092599591837,
+  "z": -2220.767600000836,
+  "e": 270838.2,
+  "n": 4725958.3,
+  "source": "DBGT ATTR_SP"
+ },
+ {
+  "name": "Campo sportivo 2",
+  "category": "sport",
+  "x": 5422.143996562809,
+  "y": 137.28350958941587,
+  "z": -2246.8131000008434,
+  "e": 270815.4,
+  "n": 4725984.4,
+  "source": "DBGT ATTR_SP"
+ },
+ {
+  "name": "Campo sportivo 3",
+  "category": "sport",
+  "x": 4741.8702950563165,
+  "y": 165.47150587255987,
+  "z": -2780.592600001022,
+  "e": 270135.1,
+  "n": 4726518.1,
+  "source": "DBGT ATTR_SP"
+ },
+ {
+  "name": "Campo sportivo 4",
+  "category": "sport",
+  "x": 4634.5559999997495,
+  "y": 166.8389790581001,
+  "z": -2813.1231000004336,
+  "e": 270027.8,
+  "n": 4726550.7,
+  "source": "DBGT ATTR_SP"
+ },
+ {
+  "name": "Campo sportivo 5",
+  "category": "sport",
+  "x": 618.8387847694685,
+  "y": 274.9168868112783,
+  "z": -2554.261600000784,
+  "e": 266012.1,
+  "n": 4726291.8,
+  "source": "DBGT ATTR_SP"
+ },
+ {
+  "name": "Campo sportivo 6",
+  "category": "sport",
+  "x": 2219.0913499994786,
+  "y": 230.85955057452713,
+  "z": -815.1015500007197,
+  "e": 267612.3,
+  "n": 4724552.6,
+  "source": "DBGT ATTR_SP"
+ },
+ {
+  "name": "Ponte 1",
+  "category": "infrastruttura",
+  "x": 5401.216377686011,
+  "y": 99.64518285357917,
+  "z": -1345.2991000013426,
+  "e": 270794.5,
+  "n": 4725082.8,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 10",
+  "category": "infrastruttura",
+  "x": 4001.6829232266173,
+  "y": 36.74608076908427,
+  "z": -1999.279600000009,
+  "e": 269394.9,
+  "n": 4725736.8,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 11",
+  "category": "infrastruttura",
+  "x": 5929.272606828483,
+  "y": 41.178767204101575,
+  "z": -1636.9771000007167,
+  "e": 271322.5,
+  "n": 4725374.5,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 12",
+  "category": "infrastruttura",
+  "x": 4801.8249913613545,
+  "y": 25.521373559157098,
+  "z": -1222.4721000008285,
+  "e": 270195.1,
+  "n": 4724960.0,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 2",
+  "category": "infrastruttura",
+  "x": 5386.320618064201,
+  "y": 102.9763894253893,
+  "z": -1347.7481000004336,
+  "e": 270779.6,
+  "n": 4725085.3,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 3",
+  "category": "infrastruttura",
+  "x": 5359.996699634241,
+  "y": 118.06942061635408,
+  "z": -1476.9956000009552,
+  "e": 270753.2,
+  "n": 4725214.5,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 4",
+  "category": "infrastruttura",
+  "x": 5399.552967043768,
+  "y": 123.19695733761202,
+  "z": -1577.4621000001207,
+  "e": 270792.8,
+  "n": 4725315.0,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 5",
+  "category": "infrastruttura",
+  "x": 6074.471317387826,
+  "y": 8.122756883933292,
+  "z": -392.57810000050813,
+  "e": 271467.7,
+  "n": 4724130.1,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 6",
+  "category": "infrastruttura",
+  "x": 5736.296388231742,
+  "y": 10.290869780767991,
+  "z": -584.7811000002548,
+  "e": 271129.5,
+  "n": 4724322.3,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 7",
+  "category": "infrastruttura",
+  "x": 5297.3211998309125,
+  "y": 16.612362612987056,
+  "z": -1010.2181000011042,
+  "e": 270690.6,
+  "n": 4724747.8,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 8",
+  "category": "infrastruttura",
+  "x": 4445.057850460755,
+  "y": 29.255701842627218,
+  "z": -1568.9421000005677,
+  "e": 269838.3,
+  "n": 4725306.5,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "Ponte 9",
+  "category": "infrastruttura",
+  "x": 5734.76478164515,
+  "y": 69.23234726770625,
+  "z": -1847.9801000012085,
+  "e": 271128.0,
+  "n": 4725585.5,
+  "source": "DBGT PONTE"
+ },
+ {
+  "name": "IP",
+  "category": "fuel",
+  "x": 5216.413342894346,
+  "y": 144.39608139839333,
+  "z": -2306.147141898051,
+  "e": 270609.6,
+  "n": 4726043.7,
+  "source": "OSM"
+ }
+]

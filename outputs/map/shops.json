@@ -1,0 +1,110 @@
+[
+ {
+  "name": "Bar del Corso",
+  "category": "bar",
+  "note": null,
+  "x": 5394.15,
+  "y": 120.66,
+  "z": -1523.65,
+  "e": 270787.4,
+  "n": 4725261.2,
+  "source": "listings: Corso Roma 21",
+  "building": "CTV_00383"
+ },
+ {
+  "name": "Bar Lillo",
+  "category": "bar",
+  "note": null,
+  "x": 5188.11,
+  "y": 139.96,
+  "z": -2329.73,
+  "e": 270581.3,
+  "n": 4726067.3,
+  "source": "listings: Via del Masseto 1",
+  "building": "CTV_00906"
+ },
+ {
+  "name": "Banca",
+  "category": "banca",
+  "note": "ann_mx1a3389",
+  "x": 5398.11,
+  "y": 119.45,
+  "z": -1500.03,
+  "e": 270791.3,
+  "n": 4725237.6,
+  "source": "user note (facade area)",
+  "building": "CTV_00476"
+ },
+ {
+  "name": "Bar in Piazza",
+  "category": "bar",
+  "note": "ann_mx1a42s8",
+  "x": 5396.51,
+  "y": 118.64,
+  "z": -1483.88,
+  "e": 270789.7,
+  "n": 4725221.4,
+  "source": "user note (facade area)",
+  "building": "CTV_00381"
+ },
+ {
+  "name": "Macelleria Gobbi",
+  "category": "macelleria",
+  "note": "ann_mx1a53ba",
+  "x": 5397.35,
+  "y": 120.46,
+  "z": -1527.9,
+  "e": 270790.6,
+  "n": 4725265.4,
+  "source": "user note (facade area)",
+  "building": "CTV_00477"
+ },
+ {
+  "name": "Cartoleria",
+  "category": "cartoleria",
+  "note": "ann_mx1a5v0f",
+  "x": 5392.89,
+  "y": 120.99,
+  "z": -1543.07,
+  "e": 270786.1,
+  "n": 4725280.6,
+  "source": "user note (facade area)",
+  "building": "CTV_00384"
+ },
+ {
+  "name": "Parrucchiera · Barbiere",
+  "category": "parrucchiere",
+  "note": "ann_mx1a6vvi",
+  "x": 5386.12,
+  "y": 123.87,
+  "z": -1580.77,
+  "e": 270779.4,
+  "n": 4725318.3,
+  "source": "user note (facade area)",
+  "building": "CTV_00404"
+ },
+ {
+  "name": "Farmacia",
+  "category": "farmacia",
+  "note": "ann_mx1a7g80",
+  "x": 5387.77,
+  "y": 125.28,
+  "z": -1626.1,
+  "e": 270781.0,
+  "n": 4725363.6,
+  "source": "user note (facade area)",
+  "building": "CTV_00397"
+ },
+ {
+  "name": "Vineria Punto Lungo",
+  "category": "vineria",
+  "note": "ann_mx1a8y0a",
+  "x": 5404.42,
+  "y": 124.66,
+  "z": -1635.16,
+  "e": 270797.7,
+  "n": 4725372.7,
+  "source": "user note (facade area)",
+  "building": "CTV_00937"
+ }
+]

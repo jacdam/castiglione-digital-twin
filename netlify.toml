@@ -1,4 +1,4 @@
-# Deploy from this machine (the data is not in git): netlify deploy --build --prod
+# Viewer data is committed; deploy with: netlify deploy --build --prod
 [build]
   command = "bash scripts/build_site.sh"
   publish = "dist"

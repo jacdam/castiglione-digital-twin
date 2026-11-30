@@ -1,0 +1,12 @@
+{
+  "crs": "EPSG:25833",
+  "origin_x": 265393.23500000034,
+  "origin_y": 4723737.539899999,
+  "origin_z": 110.0,
+  "focus_gltf": [
+    5311.387941989058,
+    136.92,
+    -1762.3851821990684
+  ],
+  "axes": "glTF: +X=east, +Y=up (elevation), -Z=north (Y-up conversion applied by exporter)"
+}

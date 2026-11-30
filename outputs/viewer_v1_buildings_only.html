@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8" />
+<title>Castiglione in Teverina — Digital Twin</title>
+<style>
+  html,body{margin:0;height:100%;font-family:system-ui,sans-serif;background:#cfd9e3}
+  #info{position:absolute;top:10px;left:10px;background:#fffd;padding:10px 12px;border-radius:6px;max-width:340px;font-size:12px}
+  #info h1{font-size:14px;margin:0 0 6px}
+  #sel{white-space:pre;font-family:ui-monospace,monospace;font-size:11px;margin-top:6px}
+  .lg span{display:inline-block;width:10px;height:10px;margin-right:4px;vertical-align:middle}
+</style>
+<script type="importmap">{"imports":{"three":"https://unpkg.com/three@0.160.0/build/three.module.js","three/addons/":"https://unpkg.com/three@0.160.0/examples/jsm/"}}</script>
+</head>
+<body>
+<div id="info">
+  <h1>Castiglione in Teverina — 3D digital twin</h1>
+  <div class="lg"><span style="background:#cdaa8c"></span>L1 measured (DBGT) <span style="background:#b4bed2"></span>L2 LiDAR
+  <span style="background:#bed2aa"></span>L3 OSM <span style="background:#e6786e"></span>L4 estimated</div>
+  <div>Drag: orbit · Right-drag: pan · Wheel: zoom · Click: building</div>
+  <div>Data: Regione Lazio DBGT 2020 (CC BY 4.0) · MASE/PCN LiDAR · © OpenStreetMap contributors (ODbL)</div>
+  <div id="sel"></div>
+</div>
+<script type="module">
+import * as THREE from 'three';
+import {OrbitControls} from 'three/addons/controls/OrbitControls.js';
+import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
+const r = new THREE.WebGLRenderer({antialias:true, preserveDrawingBuffer:true}); r.setSize(innerWidth, innerHeight); r.setPixelRatio(devicePixelRatio);
+document.body.appendChild(r.domElement);
+const scene = new THREE.Scene(); scene.background = new THREE.Color(0xcfd9e3);
+const cam = new THREE.PerspectiveCamera(50, innerWidth/innerHeight, 1, 40000);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x667755, 1.1));
+const sun = new THREE.DirectionalLight(0xffffff, 1.4); sun.position.set(-2000, 3000, 1500); scene.add(sun);
+const ctl = new OrbitControls(cam, r.domElement); window.__dbg = {scene, cam, ctl, r};
+const attrs = {};
+fetch('../data/processed/castiglione_buildings.geojson').then(x=>x.json()).then(g=>g.features.forEach(f=>attrs[f.properties.building_id]=f.properties));
+const loader = new GLTFLoader();
+loader.load('castiglione_terrain.glb', g => { g.scene.traverse(o=>{ if(o.isMesh){o.geometry.computeVertexNormals(); o.material=new THREE.MeshLambertMaterial({color:0x9bb07f,side:THREE.DoubleSide});}}); scene.add(g.scene); });
+loader.load('castiglione_buildings.glb', g => {
+  g.scene.traverse(o=>{ if(o.isMesh){ if(!o.geometry.attributes.normal) o.geometry.computeVertexNormals(); const m=new THREE.MeshLambertMaterial({vertexColors:!!o.geometry.attributes.color, color: o.geometry.attributes.color?0xffffff:0xd8b89a, side:THREE.DoubleSide}); o.material=m; }});
+  scene.add(g.scene);
+  fetch('origin.json').then(x=>x.json()).then(o=>{
+    const c = new THREE.Vector3(...o.focus_gltf);  // densest built cluster (historic centre)
+    ctl.target.copy(c); cam.position.set(c.x + 250, c.y + 220, c.z + 300); ctl.update();
+  });
+});
+const ray = new THREE.Raycaster(), mouse = new THREE.Vector2(); let last;
+r.domElement.addEventListener('click', e => {
+  mouse.set(e.clientX/innerWidth*2-1, -e.clientY/innerHeight*2+1); ray.setFromCamera(mouse, cam);
+  const hit = ray.intersectObjects(scene.children, true).find(h => attrs[h.object.name] || attrs[h.object.parent?.name]);
+  if (last) last.material.emissive.setHex(0); if (!hit) return;
+  last = hit.object; last.material = last.material.clone(); last.material.emissive.setHex(0x553300);
+  const p = attrs[hit.object.name] || attrs[hit.object.parent.name];
+  const k = ['building_id','source','source_id','tipologia','uso','nome','footprint_area_m2','ground_elevation_m','eaves_elevation_m','roof_elevation_m','height_m','total_height_m','levels','roof_shape','roof_height_m','volume_m3','height_method','height_confidence','qc_flags'];
+  document.getElementById('sel').textContent = k.map(x => `${x}: ${p[x] ?? '—'}`).join('\n');
+});
+addEventListener('resize', () => { cam.aspect = innerWidth/innerHeight; cam.updateProjectionMatrix(); r.setSize(innerWidth, innerHeight); });
+(function loop(){ requestAnimationFrame(loop); r.render(scene, cam); })();
+</script>
+</body>
+</html>

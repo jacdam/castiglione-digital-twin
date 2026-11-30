@@ -4,7 +4,17 @@ A reproducible pipeline that builds a 3D model of the municipality of **Castigli
 ISTAT 056018, Belfiore C315). Every building is a separate object with its height, its ground and roof
 elevations, and a record of where each value came from.
 
-## Run
+## Quick start (no pipeline needed)
+
+The generated map (`outputs/` and `data/processed/castiglione_buildings.geojson`) is committed, so after cloning:
+
+```bash
+python3 scripts/serve.py      # then open http://127.0.0.1:8765/outputs/viewer.html
+```
+
+The raw data (~5 GB, `data/raw/`) is only needed to regenerate the map with the pipeline below.
+
+## Run the pipeline
 
 ```bash
 uv venv .venv && uv pip install --python .venv/bin/python geopandas rasterio shapely pyproj pyogrio requests \
@@ -85,7 +95,7 @@ Shops so far: Bar del Corso (Corso Roma 21) and Bar Lillo (Via del Masseto 1).
 
 ## Deploy su Netlify
 
-`scripts/build_site.sh` crea in `dist/` un sito statico: viewer, `outputs/map/` e il GeoJSON degli edifici. Le note vengono copiate in sola lettura come `api/annotations.json`. Il deploy si fa da questa macchina, perché i dati non sono in git:
+`scripts/build_site.sh` crea in `dist/` un sito statico: viewer, `outputs/map/` e il GeoJSON degli edifici. Le note vengono copiate in sola lettura come `api/annotations.json`. I dati del viewer sono in git, quindi il deploy si può fare da qualsiasi clone:
 
     netlify deploy --build          # anteprima
     netlify deploy --build --prod   # produzione
